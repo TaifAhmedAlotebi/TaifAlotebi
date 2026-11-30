@@ -494,6 +494,75 @@ button.hbr{cursor:pointer}button.hbr:hover{background:var(--bg2)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.mnav nav a{opacity:1;transform:none}}
 .hero .seek{font:500 14.5px var(--sans);color:var(--ink);margin:-12px 0 26px;max-width:46em}.hero .seek span{color:var(--dim);margin-left:10px}
 .glance{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:30px;padding:18px 0;border-top:1px solid var(--ink)}.glance dd{font-size:15.5px}
+
+/* ---------- interactive dashboard ---------- */
+.dx-head h1{max-width:14em}.dx-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.dx-meta span{font:500 13px var(--sans);color:var(--mut);border:1px solid var(--line);padding:5px 10px;background:var(--card)}
+.dx-path{margin:8px 0 56px}.dx-path ol{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative;border-top:1px solid var(--ink)}
+.dx-path li{margin:0}.dx-path button{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:6px;padding:18px 0 18px 18px;cursor:pointer;height:100%;position:relative;transition:background .2s}
+.dx-path button::before{content:"";position:absolute;top:-5px;right:0;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1px solid var(--ink);transition:background .2s,border-color .2s}
+.dx-path li:last-child button::before{background:var(--acc);border-color:var(--acc)}.dx-path button:hover::before,.dx-path button:focus-visible::before{background:var(--acc);border-color:var(--acc)}
+.dx-path button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}.dx-path .n{font:600 12px var(--sans);color:var(--acc)}.dx-path b{font:400 22px/1.2 var(--serif)}.dx-path button>span:last-child{font-size:14.5px;color:var(--mut);line-height:1.5}
+.dx-says{margin-bottom:64px}.dx-grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.dx-grid4 article{padding:22px 0 22px 22px;border-bottom:1px solid var(--line)}.dx-grid4 article+article{padding-right:22px;border-right:1px solid var(--line)}
+.dx-grid4 h3{font-size:22px;margin:8px 0 10px;line-height:1.2}.dx-grid4 p{font-size:15px;color:var(--mut);margin:0}.dx-i{font:600 12px var(--sans);color:var(--acc)}
+.dx-explore{background:var(--bg2);padding:56px 0 64px;margin-bottom:64px}
+.dx-bar{position:sticky;top:71px;z-index:20;background:color-mix(in srgb,var(--bg2) 92%,transparent);backdrop-filter:blur(6px);padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:14px}
+.dx-ft{display:none}.dx-fs{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-end}
+.dx-f{display:flex;flex-direction:column;gap:4px;font:600 12px var(--sans);color:var(--dim)}.dx-f .sel{min-height:38px;font-size:14px;max-width:210px}
+.dx-seg{display:inline-flex;border:1px solid var(--line);background:var(--card)}.dx-seg button{border:0;background:transparent;padding:0 11px;min-height:36px;font:600 13px var(--sans);color:var(--mut);cursor:pointer;transition:background .15s,color .15s}
+.dx-seg button+button{border-right:1px solid var(--line)}.dx-seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.dx-seg button:hover{color:var(--ink)}.dx-seg button[aria-pressed=true]:hover{color:var(--bg)}
+.dx-seg.sm button{min-height:30px;padding:0 9px;font-size:12px}.dx-reset{margin-right:auto}.dx-reset[disabled]{opacity:.4;cursor:default}
+.dx-crumb{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 0 16px;font:600 14px var(--sans)}.dx-crumb button{border:0;background:none;padding:2px 0;color:var(--acc);cursor:pointer;text-decoration:underline;text-underline-offset:3px;font:inherit}.dx-crumb i{font-style:normal;color:var(--soft)}
+.dx-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:18px}
+.dx-k{background:var(--card);padding:16px 16px 12px;display:flex;flex-direction:column;gap:3px;position:relative;min-height:138px;transition:background .2s}.dx-k:hover{background:var(--bg)}
+.dx-kl{font:600 13px var(--sans);color:var(--mut)}.dx-k b{font:300 clamp(28px,2.6vw,38px)/1.1 var(--serif);color:var(--ink)}.dx-kd{font-size:12.5px;color:var(--dim);line-height:1.35}
+.dx-vs{font:600 12px var(--sans);color:var(--mut)}.dx-vs.good{color:var(--acc)}.dx-vs.bad{color:#b4543a}:root[data-theme=dark] .dx-vs.bad{color:#e08a72}
+.dx-sp{width:100%;height:26px;margin-top:auto}
+.dx-g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px}
+.dx-c{background:var(--card);border:1px solid var(--line);padding:18px 20px 20px;min-width:0;transition:box-shadow .25s,border-color .25s}.dx-c:hover{border-color:color-mix(in srgb,var(--ink) 25%,var(--line))}
+.dx-c header{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}.dx-c h3{font:600 16.5px/1.3 var(--sans);letter-spacing:0;max-width:30em}
+.dx-sub{font-size:13px;color:var(--dim);margin:4px 0 14px;line-height:1.45}
+.w4{grid-column:span 4}.w5{grid-column:span 5}.w6{grid-column:span 6}.w7{grid-column:span 7}.w8{grid-column:span 8}
+.dx-ch{position:relative}.dx-ch svg{display:block}.dx-hit{cursor:pointer;outline:none}.dx-hit:hover,.dx-hit:focus{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
+.dx-line{stroke-dasharray:2400;stroke-dashoffset:0;animation:dxdraw .8s ease-out}@keyframes dxdraw{from{stroke-dashoffset:2400}}
+.dx-hb{display:grid;gap:2px}.dx-hb button{display:grid;grid-template-columns:minmax(0,168px) minmax(0,1fr) auto;gap:10px;align-items:center;background:transparent;border:0;padding:7px 6px;text-align:right;cursor:pointer;font-size:13.5px;transition:background .15s,opacity .2s}
+.dx-hb button:hover,.dx-hb button:focus-visible{background:var(--bg2)}.dx-hb button.on{background:color-mix(in srgb,var(--acc) 12%,transparent)}.dx-hb button.dim{opacity:.45}
+.dx-hb .l{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dx-hb .t{height:9px;background:color-mix(in srgb,var(--line) 70%,transparent);position:relative}.dx-hb .t i{position:absolute;inset:0 0 0 auto;background:var(--navy);transition:width .5s cubic-bezier(.2,.7,.2,1)}
+.dx-hb button.on .t i,.dx-hb button:hover .t i{background:var(--acc)}.dx-hb .v{font-weight:600;white-space:nowrap;font-size:13px}
+.dx-map{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;max-width:520px;direction:rtl}
+.dx-tile{aspect-ratio:1;border:1px solid transparent;background:color-mix(in srgb,var(--acc) var(--f),var(--card));color:var(--ink);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1px;cursor:pointer;padding:2px;transition:transform .15s,background .3s,opacity .2s,border-color .15s;font:inherit}
+.dx-tile b{font:600 12.5px var(--sans)}.dx-tile span{font-size:10.5px;opacity:.85;white-space:nowrap}.dx-tile:hover,.dx-tile:focus-visible{transform:scale(1.07);border-color:var(--ink);z-index:1}
+.dx-tile.sel{border:2px solid var(--ink)}.dx-tile.dim{opacity:.28}.dx-tile.small{background-image:repeating-linear-gradient(-135deg,transparent 0 4px,color-mix(in srgb,var(--mut) 22%,transparent) 4px 5px)}
+.dx-leg{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:12px;color:var(--dim)}.dx-leg i{display:inline-block;width:90px;height:8px;background:linear-gradient(-90deg,color-mix(in srgb,var(--acc) 12%,var(--card)),color-mix(in srgb,var(--acc) 90%,var(--card)))}
+.dx-cmp{width:100%;border-collapse:collapse;font-size:14px}.dx-cmp th,.dx-cmp td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}.dx-cmp th:first-child{text-align:right;font-weight:500;color:var(--mut)}.dx-cmp thead th{font:600 12px var(--sans);color:var(--dim)}
+.dx-sat{display:grid;gap:16px}.dx-sr{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:end;padding:12px 0;border-bottom:1px solid var(--line)}
+.dx-sl{font:600 14px var(--sans);display:flex;flex-direction:column}.dx-sl small{font:500 12px var(--sans);color:var(--dim)}.dx-sr b{font:300 34px/1 var(--serif)}.dx-sr.late b{color:var(--acc)}
+.dx-tr{grid-column:1/-1;height:10px;background:color-mix(in srgb,var(--line) 70%,transparent);position:relative}.dx-tr i{position:absolute;inset:0 0 0 auto;background:var(--navy);transition:width .6s cubic-bezier(.2,.7,.2,1)}.dx-sr.late .dx-tr i{background:var(--acc)}
+.dx-one{grid-column:1/-1;font-size:13px;color:var(--mut)}.dx-one b{font:600 13px var(--sans);color:var(--ink)}.dx-hb .s{grid-column:1/-1;font-size:12px;color:var(--dim);margin-top:-2px}
+.dx-dist{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;align-items:end;height:250px;direction:rtl;padding-top:18px}
+.dx-col{display:grid;grid-template-rows:1fr auto auto;height:100%;position:relative;cursor:default}.dx-bar2{position:relative;display:block}.dx-bar2 i{position:absolute;right:12%;left:12%;bottom:0;background:var(--navy);transition:height .5s cubic-bezier(.2,.7,.2,1)}
+.dx-col.late .dx-bar2 i{background:var(--acc)}.dx-col:hover .dx-bar2 i{filter:brightness(1.15)}
+.dx-rv{position:absolute;right:50%;transform:translate(50%,50%);z-index:1;font:600 11px var(--sans);background:var(--card);border:1.5px solid var(--ink);border-radius:999px;padding:1px 6px;margin-bottom:calc(32px)}
+.dx-pc{font:600 12px var(--sans);text-align:center;margin-top:4px}.dx-bl{font-size:11px;color:var(--dim);text-align:center;line-height:1.25;min-height:28px}
+.dx-stage .dx-sgr{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:10px;align-items:center;margin:8px 0;font-size:13.5px}.dx-stage .t{display:flex;height:16px}
+.dx-stage .t i,.dx-key i{display:inline-block;height:100%}.s0{background:var(--soft)}.s1{background:var(--mut)}.s2{background:var(--navy)}.s2.hot{background:var(--acc)}
+.dx-key{display:flex;gap:14px;flex-wrap:wrap;color:var(--dim);margin:8px 0 0}.dx-key i{width:10px;height:10px;margin-left:6px;vertical-align:-1px}
+.dx-mc{display:grid;grid-template-columns:120px minmax(0,1fr) 52px;gap:10px;align-items:center;font-size:13px;margin:5px 0}.dx-mc .t{height:8px;background:color-mix(in srgb,var(--line) 70%,transparent);position:relative}.dx-mc .t i{position:absolute;inset:0 0 0 auto;background:var(--acc);transition:width .6s}
+.dx-empty{padding:28px 0;color:var(--mut)}
+.dx-tip{position:fixed;z-index:95;pointer-events:none;background:var(--ink);color:var(--bg);padding:9px 11px;font-size:12.5px;line-height:1.45;max-width:260px;opacity:0;transform:translateY(4px);transition:opacity .12s,transform .12s;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.dx-tip.on{opacity:1;transform:none}.dx-tip b{display:block;font-weight:600;margin-bottom:3px}.dx-tip span{display:flex;justify-content:space-between;gap:14px}.dx-tip i{font-style:normal;opacity:.7}
+.dx-find,.dx-recs,.dx-method{margin-bottom:64px}
+.dx-fl{display:grid;gap:0;border-top:1px solid var(--ink)}.dx-fl article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}
+.dx-fh h3{font-size:24px;margin-top:6px;line-height:1.2}.dx-fl dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px;margin:0}.dx-fl dt{font:600 12px var(--sans);color:var(--dim);margin-bottom:4px}.dx-fl dd{margin:0;font-size:15px}
+.dx-fig{font:400 20px/1.3 var(--serif)!important;color:var(--ink)}
+.dx-rl{list-style:none;padding:0;margin:0;border-top:1px solid var(--ink)}.dx-rl li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--line);margin:0}
+.dx-rl h3{font-size:22px;margin-bottom:6px}.dx-rl p{margin:0 0 6px}.dx-p{font:600 12px var(--sans);color:var(--acc);padding-top:6px}
+.dx-det{border:1px solid var(--line);background:var(--card)}.dx-det summary{cursor:pointer;padding:16px 18px;font:600 15px var(--sans)}.dx-det dl{margin:0;padding:0 18px 12px}.dx-det dl div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--line)}.dx-det dt{font-weight:600;font-size:14px}.dx-det dd{margin:0;font-size:14.5px;color:var(--mut)}
+@media(max-width:1100px){.w4,.w5,.w6,.w7,.w8{grid-column:span 12}.dx-grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.dx-grid4 article:nth-child(3){padding-right:0;border-right:0}}
+@media(max-width:820px){.dx-path ol{grid-template-columns:repeat(2,minmax(0,1fr))}.dx-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.dx-fl article{grid-template-columns:1fr;gap:10px}.dx-rl li{grid-template-columns:1fr;gap:4px}
+ .dx-ft{display:inline-flex}.dx-fs{display:none;margin-top:12px}.dx-fs.open{display:flex}.dx-f{flex:1 1 140px}.dx-f .sel{max-width:none;width:100%}.dx-reset{margin-right:0}.dx-bar{top:71px}}
+@media(max-width:560px){.dx-grid4{grid-template-columns:1fr}.dx-grid4 article+article{padding-right:0;border-right:0}.dx-fl dl{grid-template-columns:1fr}.dx-det dl div{grid-template-columns:1fr;gap:4px}
+ .dx-hb button{grid-template-columns:minmax(0,110px) minmax(0,1fr) auto}.dx-c{padding:16px 14px}.dx-dist{height:220px;gap:3px}.dx-bl{font-size:10px}.dx-rv{font-size:10px;padding:0 4px}.dx-k{min-height:120px;padding:14px 12px 10px}.dx-tile span{display:none}.dx-seg button{padding:0 8px}}
 .langsw{display:flex;align-items:center;gap:7px;font:600 13.5px var(--sans);white-space:nowrap}
 .langsw a{text-decoration:none;color:var(--mut);min-height:40px;display:inline-flex;align-items:center;padding:0 2px}
 .langsw a:hover{color:var(--ink)}.langsw a[aria-current]{color:var(--ink);box-shadow:inset 0 -1px 0 var(--acc)}
@@ -534,6 +603,9 @@ svg,canvas,.chart,.bpmnwrap,.gantt,.heat,.codebox,.codebox pre,.spark{direction:
 .rmode{font-weight:600}
 input,textarea{text-align:right}
 .toc a{white-space:nowrap}
+.dx-map,.dx-dist,.dx-ch{direction:ltr}.dx-tile b,.dx-tile span{direction:ltr}
+.dx-path b,.dx-grid4 h3,.dx-fh h3,.dx-rl h3{line-height:1.4}.dx-k b{line-height:1.25}
+.dx-tip span{gap:18px}
 </style>
 </head>
 <body>
@@ -837,9 +909,9 @@ const mix=(a,b,f)=>{const A=hx(a),B=hx(b);return`rgb(${A.map((v,i)=>Math.round(v
 const LET='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
 
 /* ---------- nav / role ---------- */
-const NAV=[['work','الأعمال'],['cases','دراسات الحالة'],['experience','الخبرة'],['capabilities','القدرات'],['credentials','المؤهلات'],['about','نبذة'],['resume','السيرة الذاتية'],['contact','تواصل']];
+const NAV=[['dashboard','لوحة البيانات'],['work','الأعمال'],['cases','دراسات الحالة'],['experience','الخبرة'],['capabilities','القدرات'],['credentials','المؤهلات'],['about','نبذة'],['resume','السيرة الذاتية'],['contact','تواصل']];
 $('#nav').innerHTML=NAV.map(([h,l])=>`<a href="#${h}">${l}</a>`).join('');
-$('#mnavLinks').innerHTML=[['home','الرئيسية'],...NAV].map(([h,l],i)=>`<a href="#${h}" style="animation-delay:${i*40}ms">${l}<span>${['البداية','الأدلة','القصص','المسار','المهارات','التعليم','الملف','صفحة واحدة','حديث'][i]}</span></a>`).join('');
+$('#mnavLinks').innerHTML=[['home','الرئيسية'],...NAV].map(([h,l],i)=>`<a href="#${h}" style="animation-delay:${i*40}ms">${l}<span>${['البداية','بيانات حية','الأدلة','القصص','المسار','المهارات','التعليم','الملف','صفحة واحدة','حديث'][i]}</span></a>`).join('');
 $('#fnav').innerHTML=NAV.map(([h,l])=>`<a href="#${h}">${l}</a>`).join('');
 const roleOpts=Object.entries(ROLES).map(([k,r])=>`<option value="${k}">${r.label}</option>`).join('');
 $('#role').innerHTML=roleOpts;$('#role2').innerHTML=roleOpts;
@@ -973,7 +1045,7 @@ function home(){
    <p class="slogan">البيانات، جاهزة للقرار.</p>
    <p class="pos">محللة أعمال في جدة، أعمل في مؤشرات الأداء وتقارير الأداء وحوكمة تقنية المعلومات. آخر منصب شغلته: محللة إدارة أعمال في ⁦Haji Husein Alireza &amp; Co.⁩: لوحات مؤشرات أداء في Power BI وTableau وExcel، وتقارير إدارية بالتعاون مع المالية والعمليات وتقنية المعلومات، وضبط التغيير عبر المجلس الاستشاري للتغيير.</p>
    <p class="seek"><span>متاحة لأدوار</span>${Object.values(ROLES).map(r=>esc(r.label)).join(' · ')}</p>
-   <div class="ctas"><a class="btn pri" href="#work">استعرض أعمالي</a><a class="btn" href="#resume">السيرة الذاتية</a></div>
+   <div class="ctas"><a class="btn pri" href="#work">استعرض أعمالي</a><a class="btn" href="#dashboard">لوحة البيانات التفاعلية</a><a class="btn" href="#resume">السيرة الذاتية</a></div>
    <div class="ledger num"><div><b>${P.length}</b><span>مشاريع في الملف</span></div><div><b>${real}</b><span>على بيانات عامة حقيقية</span></div><div><b>${Object.keys(ROLES).length}</b><span>أدوار مستهدفة</span></div><div><b>${ev}</b><span>مهارة مدعومة بالأدلة</span></div></div>
    <a class="cue" href="#story" data-cue>مرّر للأسفل: 480 توصيلة متأخرة حقيقية تتحول إلى قرار واحد <span aria-hidden="true">↓</span></a>
   </div></section>
@@ -1527,14 +1599,265 @@ function govProject(p){
    ['المهارات الظاهرة',skillChips(p.skills)]
   ]);
 }
+/* ================= INTERACTIVE DASHBOARD (Olist, real public data) =================
+   Every figure is computed in the browser from data/dash.json, which aggregates the same order table as the
+   Executive KPI and Delivery operations projects. Late = delivered after the promised date, on ALL delivered orders. */
+const DPATH='../data/';
+const DT={
+ nav:'لوحة البيانات التفاعلية',title:'لوحة البيانات التفاعلية',h1:'حيث يلتقي النمو بجودة الخدمة.',
+ lead:'لوحة معلومات عاملة على 99,092 طلبًا حقيقيًا من سوق إلكتروني: صفِّ حسب الفترة والمنطقة والولاية وحالة الطلب والفئة، ثم تعمّق من البرازيل كاملة حتى ولاية واحدة. كل رقم يُحسب مباشرة من بيانات Olist العامة.',
+ meta:['بيانات Olist العامة · CC BY-NC-SA 4.0','يناير 2017 – أغسطس 2018','99,092 طلبًا · 96,203 مسلّمًا'],
+ methodBtn:'المنهجية',projA:'مشروع مؤشرات الأداء التنفيذية',projB:'مشروع عمليات التوصيل',
+ pathTitle:'كيف تُقرأ اللوحة',path:[['مشكلة العمل','تضاعفت الطلبات في عام واحد. هل تواكبها الخدمة، وأين يأتي النمو على حساب تجربة العميل؟'],['التحليل','ثمانية مؤشرات أداء، واتجاهات شهرية، وتعمّق من المنطقة إلى الولاية، وتوقيت التسليم مقابل التقييمات.'],['النتيجة','التأخير، المتركّز في أشهر الذروة ومسارات الشمال الشرقي الطويلة، هو أوضح محرك للتقييمات الضعيفة.'],['التوصية','اتفاقيات مستوى خدمة للمسارات وطاقة موسم الذروة أولًا، ثم ضبط تسليم البائعين للناقل وتنبيهات التأخير الاستباقية.']],
+ saysTitle:'ماذا تقول البيانات',saysNote:'البيانات كاملة، يناير 2017 – أغسطس 2018. لا تتغير هذه الخلاصات مع عوامل التصفية.',
+ says:[['النمو سبق الخدمة.','ارتفع صافي الطلبات 137% (يناير–أغسطس 2018 مقابل 2017) بينما انخفض التسليم في الموعد من 96.5% إلى 92.3%. أرقام النمو تحتاج أن تُعرض معها كلفتها على الخدمة.'],
+  ['التسليم هو الخطر الأكبر على تجربة العميل.','متوسط تقييم الطلبات المتأخرة 2.26★ مقابل 4.28★ للطلبات في الموعد، و54.2% من الطلبات المتأخرة تحصل على نجمة واحدة. معالجة التأخير تحمي التقييمات أكثر من أي عامل آخر في هذه البيانات.'],
+  ['التأخير موسمي، أي يمكن التخطيط له.','ثلاثة أشهر (نوفمبر 2017، وفبراير ومارس 2018) تضم 21.7% من الطلبات المسلّمة لكنها تضم 48.4% من كل الطلبات المتأخرة. طاقة الذروة مسألة تخطيط لا مفاجأة.'],
+  ['الفجوة إقليمية.','يتأخر الشمال الشرقي بنسبة 12.8% مقابل 6.1% في الجنوب الشرقي: 9.4% من التوصيلات، و17.6% من الطلبات المتأخرة. ينبغي أن تبدأ مراجعات الخدمة من هناك.']],
+ exploreTitle:'استكشف البيانات',
+ f:{period:'الفترة',from:'من',to:'إلى',region:'المنطقة',state:'الولاية',status:'حالة الطلب',cat:'الفئة',all:'الكل',allReg:'جميع المناطق',allSt:'جميع الولايات',allStatus:'جميع الحالات',allCat:'جميع الفئات',reset:'إعادة ضبط عوامل التصفية',filters:'عوامل التصفية',active:'مفعّلة',presets:[['all','الأشهر الـ 20 كاملة'],['y17','2017'],['y18','يناير–أغسطس 2018'],['p17','يناير–أغسطس 2017']]},
+ crumbRoot:'البرازيل',
+ k:{orders:['الطلبات','جميع الطلبات المقدّمة'],gmv:['الإيرادات (GMV)','سعر المنتج + الشحن، لصافي الطلبات'],aov:['متوسط قيمة الطلب','GMV ÷ صافي الطلبات'],ontime:['نسبة التسليم في الموعد','سُلّمت في الموعد الموعود أو قبله'],late:['نسبة التأخير','سُلّمت بعد الموعد الموعود'],days:['متوسط مدة التسليم','متوسط الأيام من الشراء حتى التسليم'],review:['درجة التقييم','متوسط 1–5، آخر تقييم لكل طلب'],cancel:['نسبة الإلغاء','الملغاة + غير المتوفرة ÷ الطلبات']},
+ vsBrazil:'البرازيل',noDeliv:'لا توجد طلبات مسلّمة في هذا الاختيار',noData:'لا توجد طلبات تطابق عوامل التصفية هذه.',days:'يوم',pts:'نقطة',
+ trendTitle:'كيف تحرّك الحجم وجودة الخدمة شهرًا بشهر؟',trendSub:'المنطقة المظللة: الفترة المختارة. اختر شهرًا للتركيز عليه، واختره مرة أخرى لإلغاء التركيز.',
+ tm:{orders:'الطلبات',gmv:'الإيرادات',ontime:'في الموعد %',late:'التأخير %',review:'التقييم'},
+ geoTitle:'أين الخدمة هي الأضعف؟',geoSub:'كل مربع ولاية، موضوعة تقريبًا كما على الخريطة. اختر ولاية للتعمّق فيها.',
+ gm:{late:'نسبة التأخير',review:'درجة التقييم',orders:'الطلبات',gmv:'الإيرادات'},legendLow:'منخفض',legendHigh:'مرتفع',smallN:'أقل من 50 طلبًا مسلّمًا: تُقرأ بحذر.',
+ drillTitle:'التعمّق',drillBrazil:'المناطق مرتبة حسب المقياس المختار. اختر منطقة لترى ولاياتها.',drillRegion:'ولايات هذه المنطقة. اختر ولاية لعرض تفاصيلها.',drillState:'تفاصيل الولاية مقارنة بمنطقتها وبالبرازيل.',
+ cmp:['هذه الولاية','المنطقة','البرازيل'],rank:'ترتيبها في نسبة التأخير بين {n} ولاية تتجاوز 300 طلب مسلّم: {r}',topCats:'أعلى الفئات إيرادًا',back:'رجوع',
+ distTitle:'هل يغيّر التسليم المبكر أو المتأخر التقييمات؟',distSub:'الطلبات المسلّمة حسب أيام التبكير أو التأخير عن الموعد الموعود (الأعمدة) ومتوسط تقييمها (النقاط).',distCat:'لا يُطبّق عامل تصفية الفئة على هذا الرسم.',
+ buckets:['مبكر 15+ يومًا','مبكر 8–14','مبكر 1–7','في اليوم نفسه','متأخر 1–3','متأخر 4–7','متأخر 8–14','متأخر 15+'],
+ satTitle:'كم يكلّف التأخير من رضا العملاء؟',satSub:'الطلبات المسلّمة في الاختيار الحالي.',onT:'في الموعد',lateT:'متأخرة',avgRev:'متوسط التقييم',oneStar:'نسبة النجمة الواحدة',
+ catTitle:'أي الفئات تحمل الإيرادات؟',catSub:'صافي الإيرادات في الاختيار. اختر فئة للتصفية.',
+ stTitle:'ماذا حدث للطلبات؟',stSub:'توزيع حالات الطلب. اختر حالة للتصفية. مقاييس التسليم تعتمد على الطلبات المسلّمة فقط.',
+ statuses:{delivered:'مسلّم',shipped:'مشحون',invoiced:'مفوتر',processing:'قيد المعالجة',created:'مُنشأ',approved:'معتمد',canceled:'ملغى',unavailable:'غير متوفر'},
+ stageTitle:'أين تخسر الطلبات المتأخرة وقتها؟',stageSub:'وسيط الأيام لكل مرحلة. لا يتأثر بعوامل التصفية: 94,819 طلبًا مسلّمًا بطوابع زمنية كاملة للمراحل.',stg:['الاعتماد','تسليم البائع للناقل','نقل الناقل'],mainCause:'السبب الرئيسي لكل طلب متأخر',
+ findTitle:'أبرز النتائج',findNote:'البيانات كاملة. كل نتيجة تذكر رقمها، وما تُقارن به، ومعناها، وما يجب فعله بها.',fl:['الرقم','مقارنة بـ','ماذا يعني','الأثر على الأعمال'],
+ finds:[['جاء النمو بكلفة على الخدمة','صافي الطلبات +137% (22,562 ← 53,531)؛ والتسليم في الموعد 96.5% ← 92.3%','يناير–أغسطس 2018 مقابل يناير–أغسطس 2017','نما الحجم أسرع من طاقة التوصيل؛ انخفض التسليم في الموعد 4.2 نقطة بينما بالكاد تحرّك حجم السلة (R$160.53، +1.3%).','اعرض التسليم في الموعد والتقييمات بجانب الطلبات وGMV، وإلا سيبدو النمو أصح مما هو عليه.'],
+  ['الطلب المتأخر يُفقدك العميل','متوسط التقييم 2.26★ عند التأخير؛ و54.2% منها نجمة واحدة','4.28★ و6.8% نجمة واحدة عند التسليم في الموعد','العلاقة حادة: حتى التأخير من يوم إلى 3 أيام متوسطه 3.28★. وشهرًا بشهر تتحرك نسبة التسليم في الموعد ودرجة التقييم معًا (معامل ارتباط 0.84): علاقة ارتباط، لا دليل على السببية.','تعامل مع الموعد الموعود بوصفه مؤشرًا لتجربة العميل، لا مؤشرًا لوجستيًا فقط.'],
+  ['نصف التأخير كله في ثلاثة أشهر','48.4% من الطلبات المتأخرة (3,158 من 6,531)','تضم هذه الأشهر 21.7% من الطلبات المسلّمة','خرجت نوفمبر 2017 وفبراير ومارس 2018 عن النمط، بنسب تأخير 12.4% و14.1% و19.0%.','خطط لطاقة الناقلين قبل ذروة نوفمبر، وتابع نسبة التأخير الشهرية بتنبيه.'],
+  ['الشمال الشرقي يحمل الفجوة','12.8% تأخير في الشمال الشرقي','6.1% في الجنوب الشرقي؛ و4.5% في ساو باولو','يمثل الشمال الشرقي 9.4% من الطلبات المسلّمة لكن 17.6% من المتأخرة. وألاغواس (21.5%) ومارانهاو (17.5%) أسوأ الولايات الكبيرة.','ابدأ مراجعات الخدمة الإقليمية واتفاقيات مستوى الخدمة مع الناقلين على المسارات المتجهة إلى الشمال والشمال الشرقي.'],
+  ['الوقت يضيع في نقل الناقل','النقل هو السبب الرئيسي في 83.0% من الطلبات المتأخرة','تسليم البائع للناقل 15.9%، واعتماد الدفع 1.1%','تقضي الطلبات المتأخرة وسيطًا قدره 26.2 يومًا في النقل مقابل 7.0 عند التسليم في الموعد (الطلبات ذات الطوابع الزمنية الكاملة).','الحل يقع أساسًا لدى الناقلين والمسارات الطويلة؛ لكن السوق يظل مالك الوعد والتنبيه.']],
+ recTitle:'الإجراءات الموصى بها',recNote:'مقترحات تحليلية مبنية على بيانات عامة، مرتبة حسب الأولوية. لم يُنفَّذ أي منها.',pri:'الأولوية',basedOn:'مبنية على',
+ recs:[['اتفاقيات مستوى خدمة للمسارات الطويلة','حدّد مستويات خدمة على مستوى المسار للطرق المتجهة إلى الشمال والشمال الشرقي، وراجع توزيع الناقلين عليها.','النتيجتان 4 و5'],
+  ['خطط لطاقة موسم الذروة قبل نوفمبر','اتفق على طاقة الناقلين قبل الذروة، وفعّل تنبيهًا على نسبة التأخير الشهرية خلال الشهر نفسه.','النتيجة 3'],
+  ['افرض موعد تسليم البائع للناقل','وسّم الطلبات في يوم تجاوز البائع آخر موعد للشحن: 27.8% من الطلبات المتأخرة سُلّمت للناقل متأخرة، مقابل 7.6% من الطلبات في الموعد.','توقيت المراحل'],
+  ['نبّه العملاء قبل أن يُخلف الوعد','أرسل إشعار تأخير بموعد جديد قبل الموعد الموعود؛ فالتقييمات تنخفض منذ اليوم الأول للتأخير.','النتيجة 2'],
+  ['اعرض الجودة بجانب النمو','ضع نسبة التسليم في الموعد ودرجة التقييم بجانب الطلبات وGMV في الصفحة التنفيذية.','النتيجة 1']],
+ mTitle:'المنهجية',
+ m:[['مصدر البيانات','Brazilian E-Commerce Public Dataset by Olist (Kaggle)، بترخيص CC BY-NC-SA 4.0. سبعة جداول مدمجة على مستوى الطلب: الطلبات، والبنود، والمدفوعات، والتقييمات، والعملاء، والبائعون، والمنتجات.'],
+  ['عدد السجلات','99,092 طلبًا مشترى بين يناير 2017 وأغسطس 2018 (استُبعدت مرحلة انطلاق 2016 ونهاية البيانات في سبتمبر–أكتوبر 2018). و96,203 طلبًا مسلّمًا لها تاريخ تسليم، منها 94,819 بطوابع زمنية كاملة للمراحل.'],
+  ['الأبعاد','شهر الشراء (20)، وولاية العميل (27) ومنطقته (5)، وحالة الطلب (8)، وفئة المنتج (أعلى 12 فئة إيرادًا + أخرى؛ ويأخذ كل طلب فئة أعلى بنوده سعرًا).'],
+  ['تعريفات المؤشرات','الطلبات: جميع الطلبات المقدّمة. الإيرادات (GMV): سعر المنتج + الشحن لصافي الطلبات (باستثناء الملغاة وغير المتوفرة)، بالريال البرازيلي. متوسط قيمة الطلب: GMV ÷ صافي الطلبات. درجة التقييم: متوسط 1–5 لآخر تقييم لكل طلب. نسبة الإلغاء: الملغاة + غير المتوفرة ÷ الطلبات. متوسط مدة التسليم: متوسط الأيام من الشراء حتى التسليم.'],
+  ['في الموعد والتأخير','التأخير = التسليم بعد الموعد الموعود (المقدّر)، بالمقارنة على مستوى اليوم. نسبة التسليم في الموعد + نسبة التأخير = 100% من الطلبات المسلّمة البالغة 96,203، وهي القاعدة نفسها في مشروعي الملف. ولا تُستخدم الطلبات الـ 94,819 ذات الطوابع الزمنية الكاملة إلا لتوقيت المراحل.'],
+  ['القيود','سوق إلكتروني واحد، 2017–2018، ببيانات مجهّلة: النتائج تصف هذه البيانات لا Olist اليوم. العلاقة بين التقييمات والتسليم ارتباط لا سببية مثبتة. لا تتضمن البيانات هوية الناقل. الولايات قليلة الطلبات متذبذبة. لم تُطابق GMV مع قيم المدفوعات. ولا يُقسَّم رسم توقيت الوعد حسب الفئة.']],
+ shareDeliv:'من التوصيلات',shareLate:'من الطلبات المتأخرة',
+ tip:{orders:'طلب',deliv:'مسلّم',late:'متأخر',review:'التقييم',days:'متوسط الأيام',gmv:'الإيرادات',share:'من المسلّمة',sel:'اختر للتصفية'},
+ empty:'—'
+};
+const DST={AC:'أكري',AL:'ألاغواس',AM:'أمازوناس',AP:'أمابا',BA:'باهيا',CE:'سيارا',DF:'المقاطعة الاتحادية',ES:'إسبيريتو سانتو',GO:'غوياس',MA:'مارانهاو',MG:'ميناس جيرايس',MS:'ماتو غروسو دو سول',MT:'ماتو غروسو',PA:'بارا',PB:'بارايبا',PE:'بيرنامبوكو',PI:'بياوي',PR:'بارانا',RJ:'ريو دي جانيرو',RN:'ريو غراندي دو نورتي',RO:'روندونيا',RR:'رورايما',RS:'ريو غراندي دو سول',SC:'سانتا كاتارينا',SE:'سيرجيبي',SP:'ساو باولو',TO:'توكانتينس'};
+const TILE={RR:[2,0],AP:[4,0],AM:[1,1],PA:[3,1],MA:[4,1],CE:[5,1],RN:[6,1],AC:[0,2],RO:[1,2],MT:[2,2],TO:[3,2],PI:[4,2],PE:[5,2],PB:[6,2],MS:[1,3],GO:[2,3],DF:[3,3],BA:[4,3],SE:[5,3],AL:[6,3],PR:[2,4],SP:[3,4],MG:[4,4],ES:[5,4],SC:[2,5],RJ:[4,5],RS:[2,6]};
+let DD=null;
+const DS={from:0,to:19,reg:'all',st:'all',status:'all',cat:'all',gm:'late',tm:'orders',prevRange:null,open:false};
+const dsReset=()=>{Object.assign(DS,{from:0,to:DD?DD.M.length-1:19,reg:'all',st:'all',status:'all',cat:'all',prevRange:null})};
+async function dashLoad(){
+  if(DD)return DD;const r=await fetch(DPATH+'dash.json');if(!r.ok)throw new Error('load');const j=await r.json();
+  const col=(T,c)=>{const i=j[T].cols.indexOf(c);return j[T].rows.map(x=>x[i])};
+  const ix=(T,cs)=>Object.fromEntries(cs.map(c=>[c,col(T,c)]));
+  DD={M:j.months,ST:j.states,RO:j.region_of,SS:j.statuses,CT:j.cats,stage:j.stage,
+    A:ix('A',['mi','si','xi','ci','n','gmv','rs','rn']),B:ix('B',['mi','si','ci','n','late','dd','rs_on','rn_on','rs_l','rn_l','one_on','one_l']),
+    C:ix('C',['mi','si',...[0,1,2,3,4,5,6,7].flatMap(i=>['bn'+i,'bs'+i,'bc'+i])])};
+  DD.lost=new Set([DD.SS.indexOf('canceled'),DD.SS.indexOf('unavailable')]);DS.to=DD.M.length-1;return DD;
+}
+/* one pass with every filter except the dimensions in `skip` */
+function dpass(skip){
+  const D=DD,s=new Set(skip||[]),per=!s.has('per'),geo=!s.has('geo'),stt=!s.has('status'),cat=!s.has('cat');
+  const stI=DS.st==='all'?-1:D.ST.indexOf(DS.st),gOk=si=>!geo||(stI>=0?si===stI:DS.reg==='all'||D.RO[si]===DS.reg);
+  const xI=DS.status==='all'?-1:D.SS.indexOf(DS.status),cI=DS.cat==='all'?-1:D.CT.indexOf(DS.cat),pOk=mi=>!per||(mi>=DS.from&&mi<=DS.to);
+  const nm=D.M.length,z=()=>({n:0,net:0,gmv:0,rs:0,rn:0,lost:0,dn:0,late:0,dd:0,rs_on:0,rn_on:0,rs_l:0,rn_l:0,one_on:0,one_l:0});
+  const T=z(),byM=Array.from({length:nm},z),byS=D.ST.map(z),byC=D.CT.map(z),byX=D.SS.map(z),bk=Array.from({length:8},()=>({n:0,rs:0,rn:0}));
+  const a=D.A;for(let i=0;i<a.n.length;i++){if(!pOk(a.mi[i])||!gOk(a.si[i])||(stt&&xI>=0&&a.xi[i]!==xI)||(cat&&cI>=0&&a.ci[i]!==cI))continue;
+    const lost=D.lost.has(a.xi[i]),n=a.n[i];for(const o of [T,byM[a.mi[i]],byS[a.si[i]],byC[a.ci[i]],byX[a.xi[i]]]){o.n+=n;o.rs+=a.rs[i];o.rn+=a.rn[i];if(lost)o.lost+=n;else{o.net+=n;o.gmv+=a.gmv[i]}}}
+  const delivOk=!stt||xI<0||D.SS[xI]==='delivered';
+  if(delivOk){const b=D.B;for(let i=0;i<b.n.length;i++){if(!pOk(b.mi[i])||!gOk(b.si[i])||(cat&&cI>=0&&b.ci[i]!==cI))continue;
+    for(const o of [T,byM[b.mi[i]],byS[b.si[i]],byC[b.ci[i]],byX[0]]){o.dn+=b.n[i];o.late+=b.late[i];o.dd+=b.dd[i];o.rs_on+=b.rs_on[i];o.rn_on+=b.rn_on[i];o.rs_l+=b.rs_l[i];o.rn_l+=b.rn_l[i];o.one_on+=b.one_on[i];o.one_l+=b.one_l[i]}}
+    const c=D.C;for(let i=0;i<c.mi.length;i++){if(!pOk(c.mi[i])||!gOk(c.si[i]))continue;for(let k=0;k<8;k++){bk[k].n+=c['bn'+k][i];bk[k].rs+=c['bs'+k][i];bk[k].rn+=c['bc'+k][i]}}}
+  return{T,byM,byS,byC,byX,bk,deliv:delivOk};
+}
+const kv={orders:o=>o.n||null,gmv:o=>o.net?o.gmv:null,aov:o=>o.net?o.gmv/o.net:null,ontime:o=>o.dn?(o.dn-o.late)/o.dn*100:null,late:o=>o.dn?o.late/o.dn*100:null,days:o=>o.dn?o.dd/o.dn:null,review:o=>o.rn?o.rs/o.rn:null,cancel:o=>o.n?o.lost/o.n*100:null};
+const kf={orders:v=>nf(v),gmv:v=>money(v,'R$'),aov:v=>'R$'+nf(v,2),ontime:v=>nf(v,1)+'%',late:v=>nf(v,1)+'%',days:v=>nf(v,1)+' '+DT.days,review:v=>nf(v,2)+'★',cancel:v=>nf(v,2)+'%'};
+const kgood={orders:1,gmv:1,aov:1,ontime:1,late:-1,days:-1,review:1,cancel:-1};
+const fmtK=(k,v)=>v==null?DT.empty:kf[k](v);
+const regName=r=>REGN[r]||r,stName=s=>`${DST[s]||s} (${s})`;
+/* ---------- page ---------- */
+function dashboard(){
+  return`<div class="dx">
+  <div class="wrap"><header class="pagehead dx-head">${sig(DT.title,12)}<div class="ex-id" style="margin:0 0 14px">${realTag}</div><h1>${DT.h1}</h1><p>${DT.lead}</p>
+   <div class="dx-meta">${DT.meta.map(m=>`<span>${m}</span>`).join('')}</div>
+   <div class="ctas" style="margin-top:22px"><a class="btn pri" href="#dashboard" data-jump="dx-explore">${DT.exploreTitle}</a><button class="btn" type="button" data-jump="dx-method">${DT.methodBtn}</button><a class="btn" href="#project-executive-kpi">${DT.projA}</a><a class="btn" href="#project-delivery-operations">${DT.projB}</a></div></header>
+  <section class="dx-path" aria-label="${DT.pathTitle}"><div class="lbl">${DT.pathTitle}</div><ol>${DT.path.map(([h,b],i)=>`<li><button type="button" data-jump="${['dx-says','dx-explore','dx-find','dx-recs'][i]}"><span class="n">${i+1}</span><b>${h}</b><span>${b}</span></button></li>`).join('')}</ol></section>
+  <section class="dx-says" id="dx-says">${sig(DT.saysTitle,25)}<div class="dx-grid4">${DT.says.map(([h,b],i)=>`<article><span class="dx-i">${String(i+1).padStart(2,'0')}</span><h3>${h}</h3><p>${b}</p></article>`).join('')}</div><p class="mut sm" style="margin:12px 0 0">${DT.saysNote}</p></section>
+  </div>
+  <section class="dx-explore" id="dx-explore"><div class="wrap">${sig(DT.exploreTitle,50)}<div id="dxApp"><p class="mut">…</p></div></div></section>
+  <div class="wrap">
+  <section class="dx-find" id="dx-find">${sig(DT.findTitle,70)}<p class="mut">${DT.findNote}</p><div class="dx-fl">${DT.finds.map(([h,n,c,m,b],i)=>`<article><div class="dx-fh"><span class="dx-i">${String(i+1).padStart(2,'0')}</span><h3>${h}</h3></div><dl><div><dt>${DT.fl[0]}</dt><dd class="dx-fig">${n}</dd></div><div><dt>${DT.fl[1]}</dt><dd>${c}</dd></div><div><dt>${DT.fl[2]}</dt><dd>${m}</dd></div><div><dt>${DT.fl[3]}</dt><dd><b>${b}</b></dd></div></dl></article>`).join('')}</div></section>
+  <section class="dx-recs" id="dx-recs">${sig(DT.recTitle,85)}<p class="mut">${DT.recNote}</p><ol class="dx-rl">${DT.recs.map(([h,b,s],i)=>`<li><span class="dx-p">${DT.pri} ${i+1}</span><div><h3>${h}</h3><p>${b}</p><span class="mut sm">${DT.basedOn}: ${s}</span></div></li>`).join('')}</ol></section>
+  <section class="dx-method" id="dx-method">${sig(DT.mTitle,100)}<details class="dx-det"><summary>${DT.mTitle}</summary><dl>${DT.m.map(([h,b])=>`<div><dt>${h}</dt><dd>${b}</dd></div>`).join('')}</dl></details></section>
+  </div></div>`;
+}
+async function dashboardBind(){
+  $$('[data-jump]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();const t=document.getElementById(b.dataset.jump);if(!t)return;if(b.dataset.jump==='dx-method')$('.dx-det').open=true;t.scrollIntoView({behavior:reduce?'auto':'smooth'})}));
+  try{await dashLoad()}catch(e){$('#dxApp').innerHTML=`<p class="mut">${DT.noData}</p>`;return}
+  if(lastRoute!=='dashboard')return;
+  dashDraw(true);
+}
+/* ---------- tooltip ---------- */
+let dxTip=null;
+function tipOn(e){const t=e.target.closest('[data-tip]');if(!t){tipOff();return}if(!dxTip){dxTip=document.createElement('div');dxTip.className='dx-tip';dxTip.setAttribute('role','tooltip');document.body.appendChild(dxTip)}
+  dxTip.innerHTML=t.dataset.tip;dxTip.classList.add('on');const r=dxTip.getBoundingClientRect(),x=Math.min(innerWidth-r.width-8,Math.max(8,e.clientX+14)),y=e.clientY-r.height-12<8?e.clientY+18:e.clientY-r.height-12;dxTip.style.left=x+'px';dxTip.style.top=y+'px'}
+function tipOff(){if(dxTip)dxTip.classList.remove('on')}
+const tipH=(h,rows)=>esc(`<b>${h}</b>`+rows.map(([l,v])=>`<span><i>${l}</i>${v}</span>`).join(''));
+/* ---------- draw ---------- */
+const PREV={};
+function dashDraw(first){
+  const el=$('#dxApp');if(!el)return;const D=DD;
+  const base=dpass([]),noPer=dpass(['per']),noGeo=dpass(['geo']),noCat=dpass(['cat']),noSt=dpass(['status']);
+  const geoOn=DS.reg!=='all'||DS.st!=='all',T=base.T,BR=noGeo.T,nAct=[DS.from>0||DS.to<D.M.length-1,DS.reg!=='all',DS.st!=='all',DS.status!=='all',DS.cat!=='all'].filter(Boolean).length;
+  const opt=(v,l,cur)=>`<option value="${esc(v)}" ${v==cur?'selected':''}>${esc(l)}</option>`;
+  const states=D.ST.map((s,i)=>[s,i]).filter(([s,i])=>DS.reg==='all'||D.RO[i]===DS.reg);
+  const crumb=[`<button type="button" data-crumb="root">${DT.crumbRoot}</button>`].concat(DS.reg!=='all'||DS.st!=='all'?[`<button type="button" data-crumb="reg">${regName(DS.st!=='all'?D.RO[D.ST.indexOf(DS.st)]:DS.reg)}</button>`]:[]).concat(DS.st!=='all'?[`<span>${esc(stName(DS.st))}</span>`]:[]);
+  const preset=DS.from===0&&DS.to===19?'all':DS.from===0&&DS.to===11?'y17':DS.from===12&&DS.to===19?'y18':DS.from===0&&DS.to===7?'p17':'';
+  const kc=k=>{const v=kv[k](T),b=kv[k](BR),sp=noPer.byM.slice(DS.from,DS.to+1).map(kv[k]);const has=sp.filter(x=>x!=null).length>1;
+    let d='';if(geoOn&&v!=null&&b!=null){const diff=k==='review'?v-b:['ontime','late','cancel'].includes(k)?v-b:(v/b-1)*100,good=kgood[k]*diff>=0;d=`<span class="dx-vs ${Math.abs(diff)<0.05?'':good?'good':'bad'}">${DT.vsBrazil} ${fmtK(k,b)}</span>`}
+    return`<div class="dx-k" title="${esc(DT.k[k][1])}"><span class="dx-kl">${DT.k[k][0]}</span><b class="num" data-count="${v??''}" data-k="${k}">${fmtK(k,v)}</b><span class="dx-kd">${v==null&&['ontime','late','days'].includes(k)?DT.noDeliv:DT.k[k][1]}</span>${d}${has?dxSpark(sp,k):''}</div>`};
+  el.innerHTML=`<div class="dx-bar" role="region" aria-label="${DT.f.filters}">
+   <button class="dx-ft btn sm" type="button" aria-expanded="${DS.open}">${DT.f.filters}${nAct?` · ${nAct} ${DT.f.active}`:''}</button>
+   <div class="dx-fs ${DS.open?'open':''}">
+    <div class="dx-f"><span>${DT.f.period}</span><div class="dx-seg" role="group" aria-label="${DT.f.period}">${DT.f.presets.map(([k,l])=>`<button type="button" data-pre="${k}" aria-pressed="${preset===k}">${l}</button>`).join('')}</div></div>
+    <label class="dx-f"><span>${DT.f.from}</span><select class="sel" data-fl="from">${D.M.map((m,i)=>opt(i,MON(m),DS.from)).join('')}</select></label>
+    <label class="dx-f"><span>${DT.f.to}</span><select class="sel" data-fl="to">${D.M.map((m,i)=>opt(i,MON(m),DS.to)).join('')}</select></label>
+    <label class="dx-f"><span>${DT.f.region}</span><select class="sel" data-fl="reg">${opt('all',DT.f.allReg,DS.reg)}${Object.keys(REGN).map(r=>opt(r,regName(r),DS.reg)).join('')}</select></label>
+    <label class="dx-f"><span>${DT.f.state}</span><select class="sel" data-fl="st">${opt('all',DT.f.allSt,DS.st)}${states.map(([s])=>opt(s,stName(s),DS.st)).join('')}</select></label>
+    <label class="dx-f"><span>${DT.f.status}</span><select class="sel" data-fl="status">${opt('all',DT.f.allStatus,DS.status)}${D.SS.map(s=>opt(s,DT.statuses[s],DS.status)).join('')}</select></label>
+    <label class="dx-f"><span>${DT.f.cat}</span><select class="sel" data-fl="cat">${opt('all',DT.f.allCat,DS.cat)}${D.CT.map(c=>opt(c,prettyCat(c),DS.cat)).join('')}</select></label>
+    <button class="btn sm dx-reset" type="button" data-reset ${nAct?'':'disabled'}>${DT.f.reset}</button>
+   </div></div>
+  <nav class="dx-crumb" aria-label="${DT.drillTitle}">${crumb.join('<i aria-hidden="true">‹</i>')}<span class="mut sm">· ${MON(D.M[DS.from])}${DS.to!==DS.from?' – '+MON(D.M[DS.to]):''}${DS.status!=='all'?' · '+DT.statuses[DS.status]:''}${DS.cat!=='all'?' · '+esc(prettyCat(DS.cat)):''}</span></nav>
+  ${T.n?`<div class="dx-kpis">${['orders','gmv','aov','review','ontime','late','days','cancel'].map(kc).join('')}</div>
+  <div class="dx-g">
+   <article class="dx-c w8"><header><h3>${DT.trendTitle}</h3><div class="dx-seg sm" role="group">${Object.entries(DT.tm).map(([k,l])=>`<button type="button" data-tm="${k}" aria-pressed="${DS.tm===k}">${l}</button>`).join('')}</div></header><p class="dx-sub">${DT.trendSub}</p><div class="dx-ch" id="dxTrend" style="height:260px"></div></article>
+   <article class="dx-c w4"><header><h3>${DT.satTitle}</h3></header><p class="dx-sub">${DT.satSub}</p>${dxSat(T)}</article>
+   <article class="dx-c w7"><header><h3>${DT.geoTitle}</h3><div class="dx-seg sm" role="group">${Object.entries(DT.gm).map(([k,l])=>`<button type="button" data-gm="${k}" aria-pressed="${DS.gm===k}">${l}</button>`).join('')}</div></header><p class="dx-sub">${DT.geoSub}</p>${dxMap(noGeo)}</article>
+   <article class="dx-c w5"><header><h3>${DT.drillTitle}</h3>${DS.reg!=='all'||DS.st!=='all'?`<button class="btn sm" type="button" data-crumb="${DS.st!=='all'?'reg':'root'}">→ ${DT.back}</button>`:''}</header><p class="dx-sub">${DS.st!=='all'?DT.drillState:DS.reg!=='all'?DT.drillRegion:DT.drillBrazil}</p>${dxDrill(noGeo,base)}</article>
+   <article class="dx-c w7"><header><h3>${DT.distTitle}</h3></header><p class="dx-sub">${DT.distSub}${DS.cat!=='all'?' <b>'+DT.distCat+'</b>':''}</p>${dxDist(base)}</article>
+   <article class="dx-c w5"><header><h3>${DT.stageTitle}</h3></header><p class="dx-sub">${DT.stageSub}</p>${dxStage()}</article>
+   <article class="dx-c w6"><header><h3>${DT.catTitle}</h3></header><p class="dx-sub">${DT.catSub}</p>${dxCats(noCat)}</article>
+   <article class="dx-c w6"><header><h3>${DT.stTitle}</h3></header><p class="dx-sub">${DT.stSub}</p>${dxStatus(noSt)}</article>
+  </div>`:`<p class="dx-empty">${DT.noData} <button class="btn sm" type="button" data-reset>${DT.f.reset}</button></p>`}`;
+  if(T.n)mount($('#dxTrend',el),(W,H)=>$('#dxTrend',el).innerHTML=dxTrend(W,H,noPer,geoOn?dpass(['per','geo']):null));
+  dashWire(el,first);
+}
+function dashWire(el,first){
+  const go=()=>dashDraw(false);
+  el.querySelector('.dx-ft').onclick=()=>{DS.open=!DS.open;go()};
+  $$('[data-fl]',el).forEach(s=>s.onchange=()=>{const k=s.dataset.fl,v=s.value;
+    if(k==='from'){DS.from=+v;if(DS.to<DS.from)DS.to=DS.from}else if(k==='to'){DS.to=+v;if(DS.from>DS.to)DS.from=DS.to}
+    else if(k==='reg'){DS.reg=v;DS.st='all'}else if(k==='st'){DS.st=v;if(v!=='all')DS.reg=DD.RO[DD.ST.indexOf(v)]}else DS[k]=v;DS.prevRange=null;go()});
+  $$('[data-pre]',el).forEach(b=>b.onclick=()=>{const r={all:[0,19],y17:[0,11],y18:[12,19],p17:[0,7]}[b.dataset.pre];DS.from=r[0];DS.to=r[1];DS.prevRange=null;go()});
+  $$('[data-reset]',el).forEach(b=>b.onclick=()=>{dsReset();go()});
+  $$('[data-crumb]',el).forEach(b=>b.onclick=()=>{if(b.dataset.crumb==='root'){DS.reg='all';DS.st='all'}else DS.st='all';go()});
+  $$('[data-tm]',el).forEach(b=>b.onclick=()=>{DS.tm=b.dataset.tm;go()});
+  $$('[data-gm]',el).forEach(b=>b.onclick=()=>{DS.gm=b.dataset.gm;go()});
+  $$('[data-dreg]',el).forEach(b=>b.onclick=()=>{DS.reg=b.dataset.dreg;DS.st='all';go()});
+  $$('[data-dst]',el).forEach(b=>b.onclick=()=>{const s=b.dataset.dst;if(DS.st===s){DS.st='all'}else{DS.st=s;DS.reg=DD.RO[DD.ST.indexOf(s)]}go()});
+  $$('[data-dcat]',el).forEach(b=>b.onclick=()=>{DS.cat=DS.cat===b.dataset.dcat?'all':b.dataset.dcat;go()});
+  $$('[data-dstat]',el).forEach(b=>b.onclick=()=>{DS.status=DS.status===b.dataset.dstat?'all':b.dataset.dstat;go()});
+  el.onclick=e=>{const m=e.target.closest('[data-dm]');if(!m)return;const i=+m.dataset.dm;if(DS.from===i&&DS.to===i&&DS.prevRange){[DS.from,DS.to]=DS.prevRange;DS.prevRange=null}else{if(!DS.prevRange)DS.prevRange=[DS.from,DS.to];DS.from=DS.to=i}go()};
+  el.onpointermove=tipOn;el.onpointerleave=tipOff;el.onkeydown=e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-dm]')){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}};
+  /* micro-interaction: bars grow from their previous width */
+  $$('[data-bw]',el).forEach(i=>{const k=i.dataset.bk,to=i.dataset.bw;i.style.width=(PREV[k]??(first?0:to))+'%';PREV[k]=to});
+  requestAnimationFrame(()=>requestAnimationFrame(()=>$$('[data-bw]',el).forEach(i=>i.style.width=i.dataset.bw+'%')));
+}
+/* ---------- charts ---------- */
+function dxSpark(v,k){const pts=v.map((x,i)=>[i,x]).filter(p=>p[1]!=null),mn=Math.min(...pts.map(p=>p[1])),mx=Math.max(...pts.map(p=>p[1])),n=v.length-1||1;
+  const d=pts.map(([i,x],j)=>`${j?'L':'M'}${(i/n*100).toFixed(1)} ${(26-(x-mn)/((mx-mn)||1)*22).toFixed(1)}`).join('');
+  return`<svg class="dx-sp" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><path d="${d}" fill="none" stroke="var(--acc)" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>`}
+function dxTrend(W,H,P,BRp){
+  const D=DD,k=DS.tm,v=P.byM.map(kv[k]),b=BRp?BRp.byM.map(kv[k]):null,all=v.concat(b||[]).filter(x=>x!=null);
+  if(!all.length)return`<p class="dx-empty">${DT.noDeliv}</p>`;
+  const pl=W<520?40:56,pr=10,pt=12,pb=26;let mn=Math.min(...all),mx=Math.max(...all);const pad=(mx-mn)*.12||1;mn=['orders','gmv'].includes(k)?0:mn-pad;mx+=pad;
+  const n=v.length,X=i=>pl+i/(n-1)*(W-pl-pr),Y=y=>pt+(1-(y-mn)/(mx-mn))*(H-pt-pb),bw=(W-pl-pr)/(n-1);
+  const fy=y=>k==='gmv'?money(y,'R$'):k==='orders'?nf(y):k==='review'?nf(y,2):nf(y,1)+'%';
+  let s=`<rect x="${X(DS.from)-bw/2}" y="${pt}" width="${(DS.to-DS.from)*bw+bw}" height="${H-pt-pb}" fill="color-mix(in srgb,var(--acc) 9%,transparent)"/>`;
+  for(let j=0;j<=3;j++){const y=mn+(mx-mn)*j/3;s+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(y)}" y2="${Y(y)}" stroke="var(--line)"/><text x="${pl-8}" y="${Y(y)+4}" text-anchor="end" font-size="11" fill="var(--dim)" font-family="Inter Tight,IBM Plex Sans Arabic,Arial">${esc(fy(y))}</text>`}
+  const path=a=>a.map((y,i)=>y==null?'':`${i&&a[i-1]!=null?'L':'M'}${X(i).toFixed(1)} ${Y(y).toFixed(1)}`).join('');
+  if(['orders','gmv'].includes(k))s+=`<path d="${path(v)} L${X(n-1)} ${Y(mn)} L${X(0)} ${Y(mn)}Z" fill="color-mix(in srgb,var(--navy) 10%,transparent)"/>`;
+  if(b)s+=`<path d="${path(b)}" fill="none" stroke="var(--mut)" stroke-width="1.3" stroke-dasharray="4 4"/>`;
+  s+=`<path class="dx-line" d="${path(v)}" fill="none" stroke="var(--ink)" stroke-width="2"/>`;
+  v.forEach((y,i)=>{if(y==null)return;const on=i>=DS.from&&i<=DS.to;s+=`<circle cx="${X(i)}" cy="${Y(y)}" r="${on?3.6:2.4}" fill="${on?'var(--acc)':'var(--soft)'}"/>`});
+  const step=Math.ceil(n/(W<520?4:7));D.M.forEach((m,i)=>{if((i%step===0&&n-1-i>=step)||i===n-1)s+=`<text x="${X(i)}" y="${H-6}" text-anchor="${i===0?'start':i===n-1?'end':'middle'}" font-size="11" fill="var(--dim)" font-family="Inter Tight,IBM Plex Sans Arabic,Arial">${esc(MON(m))}</text>`});
+  D.M.forEach((m,i)=>{const o=P.byM[i];s+=`<rect class="dx-hit" data-dm="${i}" tabindex="0" role="button" aria-label="${esc(MON(m))}" x="${X(i)-bw/2}" y="${pt}" width="${bw}" height="${H-pt-pb}" fill="transparent" data-tip="${tipH(MON(m),[[DT.tm[k],v[i]==null?DT.empty:fy(v[i])],...(b&&b[i]!=null?[[DT.vsBrazil,fy(b[i])]]:[]),[DT.tip.orders,nf(o.n)],[DT.tip.deliv,nf(o.dn)],['',DT.tip.sel]])}"/>`});
+  return`<svg width="${W}" height="${H}" role="img" aria-label="${esc(DT.trendTitle)}">${s}</svg>`;
+}
+function dxSat(T){
+  if(!T.dn)return`<p class="dx-empty">${DT.noDeliv}</p>`;
+  const r=[[DT.onT,T.rn_on?T.rs_on/T.rn_on:null,T.rn_on?T.one_on/T.rn_on*100:null,T.dn-T.late],[DT.lateT,T.rn_l?T.rs_l/T.rn_l:null,T.rn_l?T.one_l/T.rn_l*100:null,T.late]];
+  return`<div class="dx-sat">${r.map(([l,a,o,n],i)=>`<div class="dx-sr ${i?'late':''}" data-tip="${tipH(l,[[DT.tip.orders,nf(n)],[DT.avgRev,a==null?DT.empty:nf(a,2)+'★'],[DT.oneStar,o==null?DT.empty:nf(o,1)+'%']])}"><span class="dx-sl">${l}<small>${nf(n)} ${DT.tip.orders}</small></span><b class="num">${a==null?DT.empty:nf(a,2)+'★'}</b><span class="dx-tr"><i data-bk="sat${i}" data-bw="${a==null?0:a/5*100}"></i></span><span class="dx-one">${DT.oneStar}: <b>${o==null?DT.empty:nf(o,1)+'%'}</b></span></div>`).join('')}</div>`;
+}
+function dxMap(P){
+  const D=DD,k=DS.gm,val=i=>{const o=P.byS[i];return k==='late'?kv.late(o):k==='review'?kv.review(o):k==='orders'?o.n:o.gmv};
+  const vs=D.ST.map((s,i)=>val(i)).filter(x=>x!=null&&isFinite(x)),mn=Math.min(...vs),mx=Math.max(...vs);
+  const tiles=D.ST.map((s,i)=>{const p=TILE[s];if(!p)return'';const v=val(i),o=P.byS[i],f=v==null?0:(v-mn)/((mx-mn)||1),inReg=DS.reg==='all'||D.RO[i]===DS.reg,sel=DS.st===s,small=o.dn<50;
+    const fmt=v==null?DT.empty:k==='late'?nf(v,1)+'%':k==='review'?nf(v,2):k==='orders'?nf(v):money(v,'R$');
+    return`<button type="button" class="dx-tile ${sel?'sel':''} ${inReg?'':'dim'} ${small?'small':''}" style="grid-column:${p[0]+1};grid-row:${p[1]+1};--f:${Math.round(12+f*78)}%" data-dst="${s}" aria-label="${esc(stName(s))}: ${esc(fmt)}" data-tip="${tipH(stName(s),[[regName(D.RO[i]),''],[DT.tip.orders,nf(o.n)],[DT.gm.late,o.dn?nf(o.late/o.dn*100,1)+'%':DT.empty],[DT.gm.review,o.rn?nf(o.rs/o.rn,2)+'★':DT.empty],[DT.tip.days,o.dn?nf(o.dd/o.dn,1):DT.empty],[DT.tip.gmv,money(o.gmv,'R$')],...(small?[['',DT.smallN]]:[])])}"><b>${s}</b><span>${fmt}</span></button>`}).join('');
+  return`<div class="dx-map" role="group" aria-label="${esc(DT.geoTitle)}">${tiles}</div><div class="dx-leg"><span>${DT.legendLow}</span><i></i><span>${DT.legendHigh}</span><span class="mut">· ${DT.gm[k]}</span></div>`;
+}
+function dxDrill(P,base){
+  const D=DD,k=DS.gm,m=o=>k==='late'?kv.late(o):k==='review'?kv.review(o):k==='orders'?o.n:o.gmv,f=v=>v==null?DT.empty:k==='late'?nf(v,1)+'%':k==='review'?nf(v,2)+'★':k==='orders'?nf(v):money(v,'R$');
+  const TOTD=P.T,row=(key,label,o,attr,sel)=>({key,label,o,v:m(o),attr,sel});
+  const bars=rows=>{const mx=Math.max(...rows.map(r=>r.v||0))||1;return`<div class="dx-hb">${rows.sort((a,b)=>(b.v??-1)-(a.v??-1)).map(r=>`<button type="button" class="${r.sel?'on':''}" ${r.attr} data-tip="${tipH(r.label,[[DT.tip.orders,nf(r.o.n)],[DT.gm.late,r.o.dn?nf(r.o.late/r.o.dn*100,1)+'%':DT.empty],[DT.gm.review,r.o.rn?nf(r.o.rs/r.o.rn,2)+'★':DT.empty]])}"><span class="l">${esc(r.label)}</span><span class="t"><i data-bk="dr-${r.key}" data-bw="${(r.v||0)/mx*100}"></i></span><span class="v num">${f(r.v)}</span>${r.o.dn&&TOTD.dn?`<span class="s">${nf(r.o.dn/TOTD.dn*100,1)}% ${DT.shareDeliv} · ${nf(r.o.late/(TOTD.late||1)*100,1)}% ${DT.shareLate}</span>`:''}</button>`).join('')}</div>`};
+  if(DS.st==='all'){
+    if(DS.reg==='all'){const agg={};D.ST.forEach((s,i)=>{const r=D.RO[i],o=P.byS[i];agg[r]=agg[r]||{n:0,gmv:0,rs:0,rn:0,dn:0,late:0};for(const x of ['n','gmv','rs','rn','dn','late'])agg[r][x]+=o[x]});
+      return bars(Object.keys(REGN).map(r=>row(r,regName(r),agg[r],`data-dreg="${r}"`,false)))}
+    return bars(D.ST.map((s,i)=>[s,i]).filter(([s,i])=>D.RO[i]===DS.reg).map(([s,i])=>row(s,stName(s),P.byS[i],`data-dst="${s}"`,false)));
+  }
+  const si=D.ST.indexOf(DS.st),reg=D.RO[si],S=P.byS[si],R={n:0,gmv:0,rs:0,rn:0,dn:0,late:0,dd:0,net:0},B=P.T;
+  D.ST.forEach((s,i)=>{if(D.RO[i]===reg)for(const x in R)R[x]+=P.byS[i][x]});
+  const elig=D.ST.map((s,i)=>[s,P.byS[i]]).filter(([s,o])=>o.dn>=300).sort((a,b)=>b[1].late/b[1].dn-a[1].late/a[1].dn),rk=elig.findIndex(([s])=>s===DS.st);
+  const ks=['late','review','days','orders','gmv'],kf2=(k,o)=>fmtK(k,kv[k](o));
+  const cats=DD.CT.map((c,i)=>[c,base.byC[i].gmv]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,3);
+  return`<table class="dx-cmp"><thead><tr><th></th>${DT.cmp.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${ks.map(k=>`<tr><th>${DT.k[k][0]}</th><td class="num"><b>${kf2(k,S)}</b></td><td class="num">${kf2(k,R)}</td><td class="num">${kf2(k,B)}</td></tr>`).join('')}</tbody></table>
+   <p class="sm" style="margin:12px 0 4px">${rk>=0?DT.rank.replace('{n}',elig.length).replace('{r}',`<b>${rk+1}</b>`):DT.smallN}</p>
+   ${cats.length?`<p class="sm mut" style="margin:10px 0 0">${DT.topCats}: ${cats.map(([c,g])=>`${esc(prettyCat(c))} (${money(g,'R$')})`).join(' · ')}</p>`:''}`;
+}
+function dxDist(P){
+  const tot=P.bk.reduce((a,b)=>a+b.n,0);if(!P.deliv||!tot)return`<p class="dx-empty">${DT.noDeliv}</p>`;
+  const sh=P.bk.map(b=>b.n/tot*100),mx=Math.max(...sh);
+  return`<div class="dx-dist">${P.bk.map((b,i)=>{const r=b.rn?b.rs/b.rn:null;return`<div class="dx-col ${i>=4?'late':''}" data-tip="${tipH(DT.buckets[i],[[DT.tip.deliv,nf(b.n)],[DT.tip.share,nf(sh[i],1)+'%'],[DT.avgRev,r==null?DT.empty:nf(r,2)+'★']])}"><span class="dx-rv" style="bottom:${r==null?0:(r-1)/4*100}%">${r==null?'':nf(r,1)}</span><span class="dx-bar2"><i style="height:${sh[i]/mx*100}%"></i></span><span class="dx-pc num">${nf(sh[i],1)}%</span><span class="dx-bl">${DT.buckets[i]}</span></div>`}).join('')}</div>`;
+}
+function dxStage(){
+  const g=DD.stage,rows=[[DT.onT,g.ontime],[DT.lateT,g.late]],mx=Math.max(...rows.map(([l,s])=>s.appr_h/24+s.hand_d+s.tran_d));
+  const pr=[[DT.stg[2],g.primary['Carrier transit']],[DT.stg[1],g.primary['Seller hand-off to carrier']],[DT.stg[0],g.primary['Payment approval']]];
+  return`<div class="dx-stage">${rows.map(([l,s],j)=>{const parts=[[DT.stg[0],s.appr_h/24],[DT.stg[1],s.hand_d],[DT.stg[2],s.tran_d]];return`<div class="dx-sgr"><span class="l">${l}</span><span class="t">${parts.map(([n,v],i)=>`<i class="s${i} ${j&&i===2?'hot':''}" style="width:${v/mx*100}%" data-tip="${tipH(l+' · '+n,[[DT.days,nf(v,1)]])}"></i>`).join('')}</span><span class="v num">${nf(parts.reduce((a,p)=>a+p[1],0),1)} ${DT.days}</span></div>`}).join('')}
+   <p class="dx-key sm"><span><i class="s0"></i>${DT.stg[0]}</span><span><i class="s1"></i>${DT.stg[1]}</span><span><i class="s2"></i>${DT.stg[2]}</span></p>
+   <div class="lbl" style="margin:14px 0 6px">${DT.mainCause} (${nf(g.late_valid)})</div>${pr.map(([l,v],i)=>`<div class="dx-mc"><span>${l}</span><span class="t"><i data-bk="mc${i}" data-bw="${v}"></i></span><b class="num">${nf(v,1)}%</b></div>`).join('')}</div>`;
+}
+function dxCats(P){
+  const D=DD,rows=D.CT.map((c,i)=>({c,o:P.byC[i]})).filter(r=>r.o.n).sort((a,b)=>(a.c==='other')-(b.c==='other')||b.o.gmv-a.o.gmv),mx=Math.max(...rows.map(r=>r.o.gmv))||1;
+  return`<div class="dx-hb">${rows.map(({c,o})=>`<button type="button" class="${DS.cat===c?'on':''} ${DS.cat!=='all'&&DS.cat!==c?'dim':''}" data-dcat="${c}" data-tip="${tipH(prettyCat(c),[[DT.tip.gmv,money(o.gmv,'R$')],[DT.tip.orders,nf(o.n)],[DT.gm.late,o.dn?nf(o.late/o.dn*100,1)+'%':DT.empty],[DT.gm.review,o.rn?nf(o.rs/o.rn,2)+'★':DT.empty],['',DT.tip.sel]])}"><span class="l">${esc(prettyCat(c))}</span><span class="t"><i data-bk="c-${c}" data-bw="${o.gmv/mx*100}"></i></span><span class="v num">${money(o.gmv,'R$')}</span></button>`).join('')}</div>`;
+}
+function dxStatus(P){
+  const D=DD,tot=D.SS.reduce((a,s,i)=>a+P.byX[i].n,0)||1,rows=D.SS.map((s,i)=>({s,n:P.byX[i].n})).filter(r=>r.n).sort((a,b)=>b.n-a.n);
+  return`<div class="dx-hb">${rows.map(({s,n})=>`<button type="button" class="${DS.status===s?'on':''} ${DS.status!=='all'&&DS.status!==s?'dim':''}" data-dstat="${s}" data-tip="${tipH(DT.statuses[s],[[DT.tip.orders,nf(n)],['%',nf(n/tot*100,2)+'%'],['',DT.tip.sel]])}"><span class="l">${DT.statuses[s]}</span><span class="t"><i data-bk="x-${s}" data-bw="${Math.max(.6,n/tot*100)}"></i></span><span class="v num">${nf(n)} · ${nf(n/tot*100,1)}%</span></button>`).join('')}</div>`;
+}
 /* ================= ROUTER ================= */
 const syncLang=()=>$$('[data-lang]').forEach(a=>{a.href=a.dataset.base+(location.hash&&location.hash!=='#home'?location.hash:'')});
 document.addEventListener('click',e=>{const a=e.target.closest('[data-lang]');if(a)lsSet('taif-lang',a.dataset.lang)});
-const ROUTES={home:[home,homeBind,'Taif Alotaibi — البيانات، جاهزة للقرار'],work:[work,null,'الأدلة · Taif Alotaibi'],cases:[casesPage,null,'دراسات الحالة · Taif Alotaibi'],experience:[experience,null,'المسار المهني · Taif Alotaibi'],capabilities:[capabilities,null,'القدرات · Taif Alotaibi'],about:[about,null,'نبذة · Taif Alotaibi'],credentials:[credentials,null,'التعليم والشهادات · Taif Alotaibi'],resume:[resume,null,'السيرة الذاتية · Taif Alotaibi'],contact:[contact,null,'تواصل · Taif Alotaibi']};
+const ROUTES={home:[home,homeBind,'Taif Alotaibi — البيانات، جاهزة للقرار'],dashboard:[dashboard,dashboardBind,'لوحة البيانات التفاعلية · Taif Alotaibi'],work:[work,null,'الأدلة · Taif Alotaibi'],cases:[casesPage,null,'دراسات الحالة · Taif Alotaibi'],experience:[experience,null,'المسار المهني · Taif Alotaibi'],capabilities:[capabilities,null,'القدرات · Taif Alotaibi'],about:[about,null,'نبذة · Taif Alotaibi'],credentials:[credentials,null,'التعليم والشهادات · Taif Alotaibi'],resume:[resume,null,'السيرة الذاتية · Taif Alotaibi'],contact:[contact,null,'تواصل · Taif Alotaibi']};
 let lastRoute='';
 function render(keep){
   const h=(location.hash||'#home').slice(1)||'home',y=scrollY;
-  if(hero){hero.stop();hero=null}if(story){story.stop();story=null}OBS.forEach(o=>o.disconnect());OBS=[];$('#float').classList.remove('on');
+  tipOff();if(hero){hero.stop();hero=null}if(story){story.stop();story=null}OBS.forEach(o=>o.disconnect());OBS=[];$('#float').classList.remove('on');
   let html,bind,title;
   if(h.startsWith('project-')){const id=h.slice(8),p=pById(id);html=!p?notFound():p.kind==='data'?dataProject(p):p.kind==='ba'?baProject(p):p.kind==='gov'?govProject(p):project(id);bind=()=>{projectBind(id);if(p&&p.kind==='data')dataBind(p)};title=p?p.title+' · Taif Alotaibi':'الصفحة غير موجودة'}
   else if(h.startsWith('case-')){const id=h.slice(5),c=cById(id);if(h!==lastRoute)S.step=0;html=casePage(id);bind=()=>caseBind(id);title=c?c.title+' · Taif Alotaibi':'الصفحة غير موجودة'}
