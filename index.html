@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>try{if(localStorage.getItem("taif-lang")==='"ar"'&&!/[?&]lang=en\b/.test(location.search))location.replace("ar/"+location.hash)}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Taif Alotaibi — Data, made decidable</title>
 <meta name="description" content="Taif Alotaibi: business analysis, data and BI, performance and IT delivery. Finding the signal in business data and turning it into decisions, with the evidence on file.">
@@ -10,6 +11,10 @@
 <meta property="og:type" content="profile">
 <meta name="theme-color" content="#f6f4ef">
 <link rel="canonical" href="https://taifalotaibi.com/">
+<link rel="alternate" hreflang="en" href="https://taifalotaibi.com/">
+<link rel="alternate" hreflang="ar" href="https://taifalotaibi.com/ar/">
+<link rel="alternate" hreflang="x-default" href="https://taifalotaibi.com/">
+<meta property="og:locale" content="en_GB"><meta property="og:locale:alternate" content="ar_SA">
 <meta property="og:url" content="https://taifalotaibi.com/">
 <meta property="og:site_name" content="Taif Alotaibi">
 <meta property="og:image" content="https://taifalotaibi.com/og-image.png">
@@ -22,6 +27,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231c1d21'/%3E%3Ctext x='15' y='21.5' font-family='Georgia,serif' font-size='15' fill='%23f6f4ef' text-anchor='middle'%3ETA%3C/text%3E%3Ccircle cx='26.5' cy='26.5' r='2.2' fill='%236fb7b0'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@600&text=%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Taif Alotaibi","url":"https://taifalotaibi.com/","email":"taifalotebi@gmail.com","sameAs":["https://www.linkedin.com/in/taif-alotebi"],"address":{"@type":"PostalAddress","addressLocality":"Jeddah","addressCountry":"SA"},"knowsAbout":["Business analysis","Data analysis","Business intelligence","Performance management","IT project coordination"]}</script>
 <style>
 /* VOICE: calm, exact, editorial; confidence through clarity, never hype
@@ -508,6 +514,12 @@ button.hbr{cursor:pointer}button.hbr:hover{background:var(--bg2)}
 .mono.sm2{width:42px;height:42px;font:400 13px var(--serif)}
 .plain{list-style:none;padding:0;display:grid;gap:0 40px}.plain li{padding:10px 0;border-bottom:1px solid var(--line);margin:0}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.mnav nav a{opacity:1;transform:none}}
+.langsw{display:flex;align-items:center;gap:7px;font:600 13.5px var(--sans);white-space:nowrap}
+.langsw a{text-decoration:none;color:var(--mut);min-height:40px;display:inline-flex;align-items:center;padding:0 2px}
+.langsw a:hover{color:var(--ink)}.langsw a[aria-current]{color:var(--ink);box-shadow:inset 0 -1px 0 var(--acc)}
+.langsw span{color:var(--soft)}.langsw a[lang=ar]{font-family:"IBM Plex Sans Arabic",var(--sans);font-size:14.5px}
+.mnav nav.langsw{flex-direction:row;margin:22px 0 0;border-top:0;gap:10px}.mnav nav.langsw a{font:600 16px var(--sans);padding:0 2px;border-bottom:0;display:inline-flex;animation:none;opacity:1;transform:none}.mnav nav.langsw a[lang=ar]{font-family:"IBM Plex Sans Arabic",var(--sans);font-size:17px}
+@media(max-width:560px){.tools .langsw [aria-current],.tools .langsw span{display:none}}
 </style>
 </head>
 <body>
@@ -517,6 +529,7 @@ button.hbr{cursor:pointer}button.hbr:hover{background:var(--bg2)}
   <a class="brand" href="#home" aria-label="Taif Alotaibi, home"><span class="mono" aria-hidden="true">TA</span><span class="nm">Taif Alotaibi</span></a>
   <nav class="nav" id="nav" aria-label="Main"></nav>
   <div class="tools">
+   <nav class="langsw" aria-label="Language"><a href="./" data-lang="en" data-base="./" hreflang="en" lang="en" aria-current="true">EN</a><span aria-hidden="true">|</span><a href="ar/" data-lang="ar" data-base="ar/" hreflang="ar" lang="ar">العربية</a></nav>
    <label class="lens" for="role"><span>Reading as</span><select aria-label="Reading as" id="role" class="sel"></select></label>
    <button class="rmode" id="recBtn" type="button"><span class="long">30-second </span>brief</button>
    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
@@ -529,6 +542,7 @@ button.hbr{cursor:pointer}button.hbr:hover{background:var(--bg2)}
  <nav id="mnavLinks" aria-label="Mobile"></nav>
  <label class="lbl" for="role2">Reading as</label>
  <select id="role2" class="sel" style="max-width:320px;min-height:48px"></select>
+ <nav class="langsw" aria-label="Language"><a href="./" data-lang="en" data-base="./" hreflang="en" lang="en" aria-current="true">EN</a><span aria-hidden="true">|</span><a href="ar/" data-lang="ar" data-base="ar/" hreflang="ar" lang="ar">العربية</a></nav>
 </div>
 <main id="view" tabindex="-1"></main>
 <footer>
@@ -1480,6 +1494,8 @@ function govProject(p){
   ]);
 }
 /* ================= ROUTER ================= */
+const syncLang=()=>$$('[data-lang]').forEach(a=>{a.href=a.dataset.base+(location.hash&&location.hash!=='#home'?location.hash:'')});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-lang]');if(a)lsSet('taif-lang',a.dataset.lang)});
 const ROUTES={home:[home,homeBind,'Taif Alotaibi — Data, made decidable'],work:[work,null,'The evidence · Taif Alotaibi'],cases:[casesPage,null,'Case studies · Taif Alotaibi'],experience:[experience,null,'Career path · Taif Alotaibi'],capabilities:[capabilities,null,'Capabilities · Taif Alotaibi'],about:[about,null,'About · Taif Alotaibi'],credentials:[credentials,null,'Education & certifications · Taif Alotaibi'],resume:[resume,null,'Resume · Taif Alotaibi'],contact:[contact,null,'Contact · Taif Alotaibi']};
 let lastRoute='';
 function render(keep){
@@ -1502,7 +1518,7 @@ function render(keep){
   const cv=$('#copyCv');if(cv)cv.onclick=async()=>{try{await navigator.clipboard.writeText(resumeText().txt);toast('Resume copied as plain text')}catch(e){toast('Copy was blocked by the browser')}};
   const cf=$('#cform');if(cf)cf.onsubmit=async e=>{e.preventDefault();const m=`Hi Taif,\n\n${$('#cm').value}\n\n${$('#cn').value}${$('#cr').value?'\n'+$('#cr').value:''}`;try{await navigator.clipboard.writeText(m);$('#cout').textContent='Copied. Paste it into an email to the address shown.'}catch(err){$('#cout').textContent='Copy was blocked. Select your message and copy it manually.'}};
   if(h!==lastRoute){window.scrollTo(0,0);if(lastRoute)v.focus({preventScroll:true})}else if(keep)window.scrollTo(0,y);
-  lastRoute=h;prog();
+  lastRoute=h;prog();syncLang();
 }
 window.addEventListener('hashchange',()=>render());
 const rethemed=()=>{if(story)story.repaint();if(!(location.hash||'').startsWith('#home')&&location.hash)render(true)};
