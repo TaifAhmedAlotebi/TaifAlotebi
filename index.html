@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Taif Alotaibi">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://taifahmedalotebi.github.io/TaifAlotebi/og-image.png">
-<meta name="theme-color" content="#0b0b10">
+<meta name="theme-color" content="#24012f">
 <link rel="canonical" href="https://taifahmedalotebi.github.io/TaifAlotebi/">
 <meta name="description" content="Taif Alotaibi, business and data analyst in Jeddah: KPI dashboards, business analysis, ERP certifications and interactive data projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,10 +22,10 @@
 /* VOICE a creative portfolio deck turned into a page: bold, dark, playful precision
    IDEA a presentation deck: every section is a black slide card with rounded corners, sparkles and violet pills
    PICTURE a live 3D ring of lavender discs on the cover; real interactive dashboards inside the project slides
-   COLOUR black slides on a pale lilac desk, electric violet #5b47e8, lavender #a99bff, one red slide, white type
+   COLOUR black slides on a pale lilac desk, electric violet #572854, lavender #c5948c, one red slide, white type
    TYPE Readex Pro for Arabic and display, Sora for Latin and figures
    LAYOUT one slide per section, title on the start side and picture on the other; phone: slides stack, pictures under titles */
-:root{color-scheme:light dark;--desk:light-dark(#ecebf6,#050508);--bk:#0b0b10;--card:#15151d;--line:#2a2a36;--vi:#5b47e8;--lav:#a99bff;--red:#b80c12;--wh:#f4f3ff;--mut:#a6a5b8}
+:root{color-scheme:light dark;--desk:light-dark(#fffae8,#1a0122);--bk:#24012f;--card:#330c3d;--line:#4a1f4a;--vi:#572854;--lav:#c5948c;--red:#8f5e6b;--wh:#fffae8;--mut:#d2b4b0}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
@@ -39,16 +39,16 @@ button{font:inherit;color:inherit;cursor:pointer}
 .ltr{direction:ltr;unicode-bidi:isolate}
 .deck{max-width:1320px;margin:0 auto;padding:16px max(2vw,10px) 40px;display:grid;gap:18px}
 .slide{position:relative;background:var(--bk);border-radius:30px;overflow:hidden;padding:clamp(26px,5vw,72px);isolation:isolate}
-.pill{display:inline-flex;align-items:center;gap:8px;background:var(--vi);color:#fff;border-radius:999px;padding:6px 18px;font-weight:500;font-size:15px;box-shadow:3px 3px 0 #fff}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--vi);color:#fffae8;border-radius:999px;padding:6px 18px;font-weight:500;font-size:15px;box-shadow:3px 3px 0 #fffae8}
 .chev{display:inline-flex;gap:2px;color:var(--vi);font:700 26px/1 Sora}
 .spark{position:absolute;width:var(--s,60px);height:var(--s,60px);pointer-events:none}
-.spark path{fill:#fff}
+.spark path{fill:#fffae8}
 .stripes{position:absolute;display:flex;gap:14px}
 .stripes i{width:12px;height:44px;background:var(--vi);transform:skewX(-35deg);border-radius:2px}
 .hl{position:relative;display:inline-block;padding:0 .35em}
-.hl::before{content:"";position:absolute;inset:8% -2% 6% -2%;border:2px solid #fff;border-radius:50%;transform:rotate(-4deg)}
+.hl::before{content:"";position:absolute;inset:8% -2% 6% -2%;border:2px solid #fffae8;border-radius:50%;transform:rotate(-4deg)}
 .hl::after{content:"";position:absolute;inset:auto 0 4% 18%;height:48%;background:var(--vi);z-index:-1;border-radius:999px}
-.dots{position:absolute;background-image:radial-gradient(#fff 1.6px,transparent 1.8px);background-size:18px 18px;opacity:.16;pointer-events:none}
+.dots{position:absolute;background-image:radial-gradient(#fffae8 1.6px,transparent 1.8px);background-size:18px 18px;opacity:.16;pointer-events:none}
 :focus-visible{outline:2px solid var(--lav);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -59,19 +59,19 @@ button{font:inherit;color:inherit;cursor:pointer}
 <style>
 .cover{min-height:min(88svh,760px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:20px}
 .cover .txt{position:relative;padding-inline-start:44px;z-index:2}
-.cover .rule{position:absolute;inset-inline-start:0;top:-30px;bottom:30px;width:2px;background:#fff}
-.cover .rule::before{content:"";position:absolute;top:-14px;left:50%;width:26px;height:26px;transform:translateX(-50%);background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M12 0l3 8.5 9 .5-7 5.5 2.5 9L12 18.5 4.5 23.5 7 14.5 0 9l9-.5z'/%3E%3C/svg%3E")}
+.cover .rule{position:absolute;inset-inline-start:0;top:-30px;bottom:30px;width:2px;background:#fffae8}
+.cover .rule::before{content:"";position:absolute;top:-14px;left:50%;width:26px;height:26px;transform:translateX(-50%);background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fffae8' d='M12 0l3 8.5 9 .5-7 5.5 2.5 9L12 18.5 4.5 23.5 7 14.5 0 9l9-.5z'/%3E%3C/svg%3E")}
 .cover .who{font-weight:700;font-size:18px;margin-bottom:56px}
 .cover h1{font-size:clamp(44px,6.6vw,86px);margin:18px 0 14px}
 .cover .by{font-weight:700;font-size:19px}
-.cover .site{position:absolute;bottom:clamp(26px,4vw,48px);inset-inline-start:clamp(70px,8vw,116px);font-size:15px;color:#d8d6ee}
+.cover .site{position:absolute;bottom:clamp(26px,4vw,48px);inset-inline-start:clamp(70px,8vw,116px);font-size:15px;color:#f0dfd8}
 .stage{position:relative;height:clamp(340px,46vw,600px);cursor:grab;touch-action:pan-y}
 .stage canvas{position:absolute;inset:0;width:100%;height:100%}
 .top{position:absolute;top:20px;inset-inline-end:24px;z-index:3;display:flex;gap:8px}
-.tbtn{border:1px solid #3b3a4c;background:#15151d;border-radius:999px;padding:8px 16px;min-height:42px;font-size:14px}
+.tbtn{border:1px solid #5a2f5a;background:#330c3d;border-radius:999px;padding:8px 16px;min-height:42px;font-size:14px}
 .nav{position:absolute;top:24px;inset-inline-start:clamp(26px,5vw,72px);display:flex;gap:16px;flex-wrap:wrap;font-size:14px;z-index:3}
-.nav a{text-decoration:none;color:#cfcde6;padding:8px 0}
-.nav a:hover{color:#fff}
+.nav a{text-decoration:none;color:#f0dfd8;padding:8px 0}
+.nav a:hover{color:#fffae8}
 @media(max-width:820px){.cover{grid-template-columns:minmax(0,1fr);padding-top:90px}.stage{height:360px;order:2}.cover .site{position:static;margin-top:20px}.nav{display:none}}
 </style>
 <section class="slide cover" id="top">
@@ -93,13 +93,13 @@ button{font:inherit;color:inherit;cursor:pointer}
 .intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
 .intro h2{font-size:clamp(40px,5.4vw,72px);margin-bottom:22px}
 .intro h3{font-size:22px;margin-bottom:10px}
-.intro p{color:#d8d6ee;font-size:17px;max-width:36em}
-.intro .arrow{width:46px;height:46px;border-radius:50%;border:2px solid #fff;display:grid;place-items:center;margin-top:22px;font:700 20px Sora;text-decoration:none}
+.intro p{color:#f0dfd8;font-size:17px;max-width:36em}
+.intro .arrow{width:46px;height:46px;border-radius:50%;border:2px solid #fffae8;display:grid;place-items:center;margin-top:22px;font:700 20px Sora;text-decoration:none}
 .frames{position:relative;height:clamp(340px,36vw,460px)}
-.fr{position:absolute;border-radius:24px;overflow:hidden;background:#1b1a26;border:1px solid #2f2e40;padding:18px}
+.fr{position:absolute;border-radius:24px;overflow:hidden;background:#330c3d;border:1px solid #4a1f4a;padding:18px}
 .fr.a{inset:0 0 34% 22%}
 .fr.b{inset:46% 34% 0 0;background:var(--vi);border:0}
-.fr h4{font-size:14px;color:#cfcde6;font-weight:500;margin-bottom:6px}
+.fr h4{font-size:14px;color:#f0dfd8;font-weight:500;margin-bottom:6px}
 .fr .big{font:700 clamp(30px,3.6vw,46px)/1 Sora;direction:ltr;text-align:end}
 .fr svg{width:100%;height:calc(100% - 30px);display:block}
 @media(max-width:820px){.intro{grid-template-columns:minmax(0,1fr)}}
@@ -114,7 +114,7 @@ button{font:inherit;color:inherit;cursor:pointer}
  </div>
  <div class="frames">
   <div class="fr a"><h4 data-t="iF1">نمو الطلبات مقابل التسليم في الموعد</h4><svg id="mini1"></svg></div>
-  <div class="fr b"><h4 style="color:#e6e2ff" data-t="iF2">شهادات وبرامج</h4><div class="big" id="credCount">22</div><p style="color:#e6e2ff;font-size:14px;margin-top:8px" data-t="iF3">منها 6 شهادات مهنية من IBM وSAP وOracle وهارفارد وAsana</p></div>
+  <div class="fr b"><h4 style="color:#f0dfd8" data-t="iF2">شهادات وبرامج</h4><div class="big" id="credCount">22</div><p style="color:#f0dfd8;font-size:14px;margin-top:8px" data-t="iF3">منها 6 شهادات مهنية من IBM وSAP وOracle وهارفارد وAsana</p></div>
   <svg class="spark" style="--s:90px;bottom:-10px;inset-inline-end:-6px" viewBox="0 0 100 100"><path d="M50 0C54 36 64 46 100 50 64 54 54 64 50 100 46 64 36 54 0 50 36 46 46 36 50 0Z"/></svg>
  </div>
 </section>
@@ -123,7 +123,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .focus{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
 .focus .side{background:var(--vi);border-radius:22px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
 .focus .side h2{font-size:clamp(34px,4vw,50px)}
-.focus .side p{color:#e6e2ff}
+.focus .side p{color:#f0dfd8}
 .fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .fc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;transition:transform .2s,border-color .2s}
 .fc:hover{transform:translateY(-4px);border-color:var(--lav)}
@@ -131,7 +131,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .fc h3{font-size:20px;margin-bottom:6px}
 .fc p{font-size:15px;color:var(--mut)}
 .fc .tl{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.fc .tl span{font-size:12.5px;border:1px solid #3b3a4c;border-radius:999px;padding:2px 10px;color:#d8d6ee}
+.fc .tl span{font-size:12.5px;border:1px solid #5a2f5a;border-radius:999px;padding:2px 10px;color:#f0dfd8}
 @media(max-width:980px){.focus{grid-template-columns:minmax(0,1fr)}.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.fgrid{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -143,11 +143,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 <style>
 .work .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 30px;margin-bottom:26px}
 .work .head h2{font-size:clamp(40px,5.6vw,76px);margin-top:14px}
-.work .line{height:2px;background:#fff;margin-top:20px;position:relative;width:min(420px,70%)}
+.work .line{height:2px;background:#fffae8;margin-top:20px;position:relative;width:min(420px,70%)}
 .work .line::before{content:"✦";position:absolute;inset-inline-start:-6px;top:-15px;font-size:24px;line-height:1}
 .tabs{display:flex;flex-wrap:wrap;gap:8px}
-.tab{border:1px solid #3b3a4c;background:transparent;border-radius:999px;padding:10px 18px;min-height:44px;font-size:15px}
-.tab[aria-selected=true]{background:var(--vi);border-color:var(--vi);box-shadow:3px 3px 0 #fff}
+.tab{border:1px solid #5a2f5a;background:transparent;border-radius:999px;padding:10px 18px;min-height:44px;font-size:15px}
+.tab[aria-selected=true]{background:var(--vi);border-color:var(--vi);box-shadow:3px 3px 0 #fffae8}
 .dash{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:16px}
 .pan{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px}
 .pan h3{font-size:17px;margin-bottom:2px}
@@ -156,18 +156,18 @@ button{font:inherit;color:inherit;cursor:pointer}
 .kp{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
 .kp:first-child{background:var(--vi);border-color:var(--vi)}
 .kp b{display:block;font:700 clamp(22px,2.6vw,32px)/1.1 Sora;direction:ltr;text-align:end}
-.kp span{font-size:13.5px;color:#d8d6ee}
+.kp span{font-size:13.5px;color:#f0dfd8}
 .fig{position:relative;height:300px}
 .fig.s{height:250px}
 .fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;direction:ltr}
-.fig text{font:12.5px Sora,"Readex Pro",sans-serif;fill:#a6a5b8}
-.fig .lab{fill:#fff;font-weight:600}
+.fig text{font:12.5px Sora,"Readex Pro",sans-serif;fill:#d2b4b0}
+.fig .lab{fill:#fffae8;font-weight:600}
 .story{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
-.story div{background:#262535;border-radius:16px;padding:16px 18px;font-size:15px;color:#e3e1f5}
+.story div{background:#3d1446;border-radius:16px;padding:16px 18px;font-size:15px;color:#f0dfd8}
 .story b{display:block;color:var(--lav);font-size:13px;font-weight:500;margin-bottom:4px}
 .src{font-size:13px;color:var(--mut);margin-top:12px}
-.tag{display:inline-block;font-size:12.5px;border-radius:999px;padding:2px 10px;background:#262535;color:#cfcde6;margin-inline-end:6px}
-.tip{position:absolute;pointer-events:none;background:#fff;color:#0b0b10;border-radius:10px;padding:6px 10px;font-size:13px;white-space:nowrap;opacity:0;transform:translate(-50%,-110%);transition:opacity .12s;z-index:4;direction:ltr}
+.tag{display:inline-block;font-size:12.5px;border-radius:999px;padding:2px 10px;background:#3d1446;color:#f0dfd8;margin-inline-end:6px}
+.tip{position:absolute;pointer-events:none;background:#fffae8;color:#24012f;border-radius:10px;padding:6px 10px;font-size:13px;white-space:nowrap;opacity:0;transform:translate(-50%,-110%);transition:opacity .12s;z-index:4;direction:ltr}
 @media(max-width:980px){.dash,.story{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="slide work" id="work">
@@ -189,13 +189,13 @@ button{font:inherit;color:inherit;cursor:pointer}
 <style>
 .cases{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
 .case{border-radius:24px;overflow:hidden;background:var(--card);border:1px solid var(--line);display:grid;grid-template-rows:auto 1fr}
-.case .art{height:150px;position:relative;background:linear-gradient(120deg,#2b1f8f,#5b47e8 45%,#a99bff);overflow:hidden}
-.case:nth-child(2) .art{background:linear-gradient(120deg,#5b0a14,#b80c12 50%,#ff7a66)}
+.case .art{height:150px;position:relative;background:linear-gradient(120deg,#24012f,#572854 45%,#c5948c);overflow:hidden}
+.case:nth-child(2) .art{background:linear-gradient(120deg,#572854,#8f5e6b 50%,#c5948c)}
 .case .art svg{position:absolute;inset:0;width:100%;height:100%}
 .case .body{padding:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:18px}
 .case h3{font-size:26px;margin-top:6px}
-.case .box{background:#fff;color:#0b0b10;border-radius:14px;padding:14px 16px;font-size:14.5px}
-.case ul{margin:10px 0 0;padding-inline-start:18px;font-size:14px;color:#d8d6ee}
+.case .box{background:#fffae8;color:#24012f;border-radius:14px;padding:14px 16px;font-size:14.5px}
+.case ul{margin:10px 0 0;padding-inline-start:18px;font-size:14px;color:#f0dfd8}
 @media(max-width:980px){.cases,.case .body{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="slide" id="cases">
@@ -206,7 +206,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <style>
 .path{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(20px,4vw,56px)}
 .path h2{font-size:clamp(40px,5.4vw,72px)}
-.path .lead{color:#d8d6ee;margin-top:16px;max-width:26em}
+.path .lead{color:#f0dfd8;margin-top:16px;max-width:26em}
 .jobs{display:grid;gap:14px}
 .job{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 24px;position:relative}
 .job:first-child{border-color:var(--vi);box-shadow:5px 5px 0 var(--vi)}
@@ -214,7 +214,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .job h3{font-size:21px}
 .job .dt{font:600 14px Sora;color:var(--lav);white-space:nowrap}
 .job .org{color:var(--mut);font-size:15px;margin:4px 0 10px}
-.job ul{margin:0;padding-inline-start:18px;font-size:15px;color:#dedcf2}
+.job ul{margin:0;padding-inline-start:18px;font-size:15px;color:#f0dfd8}
 .job li{margin-bottom:4px}
 @media(max-width:900px){.path{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -227,16 +227,16 @@ button{font:inherit;color:inherit;cursor:pointer}
 <style>
 .phil{background:var(--red);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
 .phil::before{content:"";position:absolute;inset:8% 6% 8% 48%;background-image:linear-gradient(rgba(255,255,255,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.22) 1px,transparent 1px);background-size:44px 44px;z-index:-1}
-.phil h2{font-size:clamp(44px,6vw,80px);color:#0b0b10}
+.phil h2{font-size:clamp(44px,6vw,80px);color:#24012f}
 .steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.steps div{background:#141019;border-radius:18px;padding:18px}
+.steps div{background:#24012f;border-radius:18px;padding:18px}
 .steps b{display:block;font-size:20px;margin-bottom:6px}
-.steps span{font:700 13px Sora;color:#ff8f86}
-.steps p{font-size:14.5px;color:#dedcf2}
+.steps span{font:700 13px Sora;color:#fffae8}
+.steps p{font-size:14.5px;color:#f0dfd8}
 @media(max-width:820px){.phil{grid-template-columns:minmax(0,1fr)}.phil::before{inset:50% 4% 4% 4%}}
 </style>
 <section class="slide phil" id="phil">
- <div><div class="chev" style="color:#0b0b10" aria-hidden="true">›››››</div><h2 style="margin-top:14px" data-t="phH">فلسفتي في العمل</h2><p style="margin-top:16px;color:#ffe3e1;max-width:28em" data-t="phP">الرقم وحده ما يكفي. أهتم بأن يتحول كل تحليل إلى قرار واضح، وأن نقيس بعدها هل نجح.</p></div>
+ <div><div class="chev" style="color:#24012f" aria-hidden="true">›››››</div><h2 style="margin-top:14px" data-t="phH">فلسفتي في العمل</h2><p style="margin-top:16px;color:#fffae8;max-width:28em" data-t="phP">الرقم وحده ما يكفي. أهتم بأن يتحول كل تحليل إلى قرار واضح، وأن نقيس بعدها هل نجح.</p></div>
  <div class="steps" id="steps"></div>
 </section>
 
@@ -246,7 +246,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}
 .cc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
-.cc.cert{border-color:var(--vi);background:linear-gradient(160deg,#211a55,#15151d 60%)}
+.cc.cert{border-color:var(--vi);background:linear-gradient(160deg,#572854,#330c3d 60%)}
 .cc .k{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;color:var(--mut);flex-wrap:wrap}
 .cc h4{font-size:16px;font-weight:500;line-height:1.35}
 .cc .is{font-size:13.5px;color:var(--mut);flex:1}
@@ -263,11 +263,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 .ty .dots{inset:20% 52% 30% 0;opacity:.5}
 .ty h2{font-size:clamp(48px,6.6vw,92px);position:relative}
 .ty .nm{font-weight:500;margin-bottom:14px;position:relative}
-.ty .sub{margin-top:16px;color:#e6e2ff;position:relative}
+.ty .sub{margin-top:16px;color:#f0dfd8;position:relative}
 .ty .blk{background:var(--bk);border-radius:26px;height:100%;min-height:300px;position:relative;overflow:hidden}
 .ty .blk svg{position:absolute;inset:0;width:100%;height:100%}
 .contacts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-.ct{background:#fff;color:#0b0b10;border-radius:999px;padding:12px 22px;min-height:48px;display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:500}
+.ct{background:#fffae8;color:#24012f;border-radius:999px;padding:12px 22px;min-height:48px;display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:500}
 @media(max-width:820px){.ty{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="slide ty" id="contact">
@@ -322,12 +322,12 @@ const DASH=[
   src:{ar:'بيانات Olist، 94,819 طلباً مسلّماً بتوقيت كامل · تحليل مراحل العملية',en:'Olist dataset, 94,819 delivered orders with full timestamps · process stage analysis'}}
 ];
 const F=[
- {c:'#a99bff',n:{ar:'تحليل الأعمال',en:'Business analysis'},l:{ar:'المتطلبات، ونمذجة العمليات، وتحسينها مع أصحاب المصلحة.',en:'Requirements, process modelling and improvement with stakeholders.'},t:['BPMN','User stories','UAT']},
- {c:'#5b47e8',n:{ar:'البيانات ومؤشرات الأداء',en:'Data & KPIs'},l:{ar:'لوحات مؤشرات بتنبيهات، وتحليل الاتجاهات والفروقات.',en:'KPI dashboards with alerts, trend and variance analysis.'},t:['Power BI','Tableau','Excel']},
- {c:'#ff5a5f',n:{ar:'حوكمة التقنية والتغيير',en:'IT governance & change'},l:{ar:'مجلس استشارات التغيير، وتقييم المخاطر وتحليل الأثر.',en:'Change Advisory Board, risk and impact analysis.'},t:['CAB','Risk','Policy']},
- {c:'#f4f3ff',n:{ar:'تقنية المعلومات والدعم',en:'IT & support'},l:{ar:'إدارة الأجهزة والأصول، والمتطلبات والتوثيق الفني.',en:'Devices and assets, requirements and documentation.'},t:['IT support','Assets','SDLC']},
- {c:'#7d6bff',n:{ar:'أنظمة ERP',en:'ERP systems'},l:{ar:'شهادات معتمدة في Oracle Fusion Cloud CX وSAP.',en:'Certified in Oracle Fusion Cloud CX and SAP.'},t:['Oracle','SAP']},
- {c:'#c9c0ff',n:{ar:'إدارة المشاريع',en:'Project management'},l:{ar:'التخطيط، ومصفوفة RACI، وسجل المخاطر، وتقارير الحالة.',en:'Planning, RACI, risk registers and status reporting.'},t:['Asana','PMP prep','RACI']}];
+ {c:'#c5948c',n:{ar:'تحليل الأعمال',en:'Business analysis'},l:{ar:'المتطلبات، ونمذجة العمليات، وتحسينها مع أصحاب المصلحة.',en:'Requirements, process modelling and improvement with stakeholders.'},t:['BPMN','User stories','UAT']},
+ {c:'#8f5e6b',n:{ar:'البيانات ومؤشرات الأداء',en:'Data & KPIs'},l:{ar:'لوحات مؤشرات بتنبيهات، وتحليل الاتجاهات والفروقات.',en:'KPI dashboards with alerts, trend and variance analysis.'},t:['Power BI','Tableau','Excel']},
+ {c:'#d2b4b0',n:{ar:'حوكمة التقنية والتغيير',en:'IT governance & change'},l:{ar:'مجلس استشارات التغيير، وتقييم المخاطر وتحليل الأثر.',en:'Change Advisory Board, risk and impact analysis.'},t:['CAB','Risk','Policy']},
+ {c:'#fffae8',n:{ar:'تقنية المعلومات والدعم',en:'IT & support'},l:{ar:'إدارة الأجهزة والأصول، والمتطلبات والتوثيق الفني.',en:'Devices and assets, requirements and documentation.'},t:['IT support','Assets','SDLC']},
+ {c:'#8f5e6b',n:{ar:'أنظمة ERP',en:'ERP systems'},l:{ar:'شهادات معتمدة في Oracle Fusion Cloud CX وSAP.',en:'Certified in Oracle Fusion Cloud CX and SAP.'},t:['Oracle','SAP']},
+ {c:'#c5948c',n:{ar:'إدارة المشاريع',en:'Project management'},l:{ar:'التخطيط، ومصفوفة RACI، وسجل المخاطر، وتقارير الحالة.',en:'Planning, RACI, risk registers and status reporting.'},t:['Asana','PMP prep','RACI']}];
 const SH=['M10 40L40 10 70 40 40 70Z','M8 62L40 8 72 62Z','M40 8A32 32 0 1 1 39.9 8Z','M12 12H68V68H12Z','M40 6L70 24V56L40 74 10 56V24Z','M40 10C55 10 70 25 70 40S55 70 40 70 10 55 10 40 25 10 40 10M40 26A14 14 0 1 0 40.1 26Z'];
 const CASES=[
  {n:{ar:'استثناءات التوصيل: المتطلبات وإعادة التصميم',en:'Delivery exceptions: requirements & redesign'},p:{ar:'الطلبات المتأخرة تُكتشف فقط بعد شكوى العميل، وخدمة العملاء تلاحق البائعين بالإيميل.',en:'Late orders are found only through complaints, and customer service chases sellers by email.'},
@@ -375,7 +375,7 @@ function texts(){
  $('lang').textContent=T[L].lang;$('backL').href=L==='ar'?'ar/':'app.html';$('moreL').href=L==='ar'?'ar/#work':'app.html#work';
 }
 function fields(){$('fgrid').innerHTML=F.map((f,i)=>`<article class="fc"><svg class="ic" viewBox="0 0 80 80"><path d="${SH[i]}" fill="${f.c}" fill-rule="evenodd"/></svg><h3>${esc(t(f.n))}</h3><p>${esc(t(f.l))}</p><div class="tl">${f.t.map(x=>`<span>${esc(x)}</span>`).join('')}</div></article>`).join('')}
-function cases(){$('caseGrid').innerHTML=CASES.map((c,i)=>`<article class="case"><div class="art"><svg viewBox="0 0 600 150" preserveAspectRatio="xMidYMid slice">${i?'<g fill="none" stroke="#fff" stroke-opacity=".35">'+[0,1,2,3,4,5,6].map(k=>`<rect x="${40+k*80}" y="${30+(k%3)*18}" width="60" height="${60-(k%3)*10}" rx="8"/>`).join('')+'</g>':'<g fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2"><circle cx="90" cy="75" r="24"/><path d="M114 75H210"/><rect x="210" y="50" width="110" height="50" rx="10"/><path d="M320 75H400"/><path d="M430 45L460 75 430 105 400 75Z"/><path d="M460 75H540"/><circle cx="560" cy="75" r="18" stroke-width="5"/></g>'}</svg></div>
+function cases(){$('caseGrid').innerHTML=CASES.map((c,i)=>`<article class="case"><div class="art"><svg viewBox="0 0 600 150" preserveAspectRatio="xMidYMid slice">${i?'<g fill="none" stroke="#fffae8" stroke-opacity=".35">'+[0,1,2,3,4,5,6].map(k=>`<rect x="${40+k*80}" y="${30+(k%3)*18}" width="60" height="${60-(k%3)*10}" rx="8"/>`).join('')+'</g>':'<g fill="none" stroke="#fffae8" stroke-opacity=".4" stroke-width="2"><circle cx="90" cy="75" r="24"/><path d="M114 75H210"/><rect x="210" y="50" width="110" height="50" rx="10"/><path d="M320 75H400"/><path d="M430 45L460 75 430 105 400 75Z"/><path d="M460 75H540"/><circle cx="560" cy="75" r="18" stroke-width="5"/></g>'}</svg></div>
   <div class="body"><div><span class="pill">${esc(T[L].sim)}</span><h3>${esc(t(c.n))}</h3></div><div><div class="box"><b>${esc(T[L].prob)}:</b> ${esc(t(c.p))}</div><ul>${t(c.d).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div></article>`).join('')}
 function jobs(){$('jobs').innerHTML=J.map(j=>`<article class="job"><div class="hd"><h3>${esc(t(j.n))}</h3><span class="dt">${esc(t(j.d))}</span></div><div class="org">${esc(t(j.o))}</div><ul>${t(j.b).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></article>`).join('')}
 function steps(){$('steps').innerHTML=STEPS.map((s,i)=>`<div><span>0${i+1}</span><b>${esc(t(s[0]))}</b><p>${esc(t(s[1]))}</p></div>`).join('')}
@@ -401,7 +401,7 @@ const fmt=n=>n>=1e6?(n/1e6).toFixed(2)+'M':n>=1e3?(n/1e3).toFixed(n>=1e4?0:1)+'k
 function tipOn(id,svg){const tp=tipOf(id);svg.onpointermove=e=>{const g=e.target.closest('[data-tip]');if(!g){tp.style.opacity=0;return}const r=$(id).getBoundingClientRect();tp.textContent=g.dataset.tip;tp.style.left=(e.clientX-r.left)+'px';tp.style.top=(e.clientY-r.top)+'px';tp.style.opacity=1};svg.onpointerleave=()=>tp.style.opacity=0}
 function hbars(id,rows,max,fmtv,col){ // rows [label,value,hot]
  const s=svgOf(id),W=s.clientWidth,H=s.clientHeight,lw=Math.min(150,W*.34),vw=52,rh=H/rows.length;
- s.innerHTML=rows.map((r,i)=>{const y=i*rh,w=Math.max(2,(W-lw-vw-8)*r[1]/max);return `<g data-tip="${esc(r[0])}: ${esc(fmtv(r[1]))}"><text x="${lw-8}" y="${y+rh/2+4}" text-anchor="end" class="${r[2]?'lab':''}">${esc(r[0])}</text><rect x="${lw}" y="${y+rh*.2}" width="${w}" height="${rh*.6}" rx="${Math.min(8,rh*.3)}" fill="${r[2]?'#a99bff':col||'#5b47e8'}"/><text x="${lw+w+6}" y="${y+rh/2+4}" class="lab num">${esc(fmtv(r[1]))}</text></g>`}).join('');
+ s.innerHTML=rows.map((r,i)=>{const y=i*rh,w=Math.max(2,(W-lw-vw-8)*r[1]/max);return `<g data-tip="${esc(r[0])}: ${esc(fmtv(r[1]))}"><text x="${lw-8}" y="${y+rh/2+4}" text-anchor="end" class="${r[2]?'lab':''}">${esc(r[0])}</text><rect x="${lw}" y="${y+rh*.2}" width="${w}" height="${rh*.6}" rx="${Math.min(8,rh*.3)}" fill="${r[2]?'#c5948c':col||'#572854'}"/><text x="${lw+w+6}" y="${y+rh/2+4}" class="lab num">${esc(fmtv(r[1]))}</text></g>`}).join('');
  tipOn(id,s);
 }
 function draw(){
@@ -409,10 +409,10 @@ function draw(){
  if(id==='kpi'){
   const s=svgOf('c1'),W=s.clientWidth,H=s.clientHeight,m={l:42,r:42,t:14,b:28},iw=W-m.l-m.r,ih=H-m.t-m.b,n=ORD.length,bw=iw/n;
   const y1=v=>m.t+ih-(v/8000)*ih,y2=v=>m.t+ih-((v-75)/25)*ih,x=i=>m.l+i*bw+bw/2;
-  let o=[0,2000,4000,6000,8000].map(v=>`<line x1="${m.l}" x2="${W-m.r}" y1="${y1(v)}" y2="${y1(v)}" stroke="#2a2a36"/><text x="${m.l-6}" y="${y1(v)+4}" text-anchor="end">${fmt(v)}</text>`).join('');
+  let o=[0,2000,4000,6000,8000].map(v=>`<line x1="${m.l}" x2="${W-m.r}" y1="${y1(v)}" y2="${y1(v)}" stroke="#4a1f4a"/><text x="${m.l-6}" y="${y1(v)+4}" text-anchor="end">${fmt(v)}</text>`).join('');
   o+=[75,85,95].map(v=>`<text x="${W-m.r+6}" y="${y2(v)+4}">${v}%</text>`).join('');
-  o+=ORD.map((v,i)=>{const hot=ONT[i]<90;return `<g data-tip="${MON[i]} · ${v.toLocaleString()} ${ar?'طلب':'orders'} · ${ONT[i]}% ${ar?'في الموعد':'on time'}"><rect x="${x(i)-bw*.36}" y="${y1(v)}" width="${bw*.72}" height="${m.t+ih-y1(v)}" rx="3" fill="${hot?'#ff5a8a':'#5b47e8'}"/></g>`}).join('');
-  o+=`<path d="${ONT.map((v,i)=>(i?'L':'M')+x(i)+' '+y2(v)).join('')}" fill="none" stroke="#fff" stroke-width="2.5"/>`+ONT.map((v,i)=>`<circle cx="${x(i)}" cy="${y2(v)}" r="3" fill="#fff"/>`).join('');
+  o+=ORD.map((v,i)=>{const hot=ONT[i]<90;return `<g data-tip="${MON[i]} · ${v.toLocaleString()} ${ar?'طلب':'orders'} · ${ONT[i]}% ${ar?'في الموعد':'on time'}"><rect x="${x(i)-bw*.36}" y="${y1(v)}" width="${bw*.72}" height="${m.t+ih-y1(v)}" rx="3" fill="${hot?'#fffae8':'#572854'}"/></g>`}).join('');
+  o+=`<path d="${ONT.map((v,i)=>(i?'L':'M')+x(i)+' '+y2(v)).join('')}" fill="none" stroke="#fffae8" stroke-width="2.5"/>`+ONT.map((v,i)=>`<circle cx="${x(i)}" cy="${y2(v)}" r="3" fill="#fffae8"/>`).join('');
   o+=MON.map((mm,i)=>i%(W<520?6:3)===0?`<text x="${x(i)}" y="${H-8}" text-anchor="middle">${mm.slice(2).replace('-','/')}</text>`:'').join('');
   o+=`<text x="${x(14)}" y="${y2(81)+18}" text-anchor="middle" class="lab">81%</text>`;
   s.innerHTML=o;tipOn('c1',s);
@@ -420,31 +420,31 @@ function draw(){
  }
  if(id==='rfm'){
   const s=svgOf('c1'),W=s.clientWidth,H=s.clientHeight,lw=Math.min(140,W*.32),rh=(H-24)/SEG.length,sc=(W-lw-46)/70;
-  s.innerHTML=SEG.map((r,i)=>{const y=i*rh;return `<g data-tip="${esc(ar?r[1]:r[0])}: ${r[2]}% ${ar?'من العملاء':'of customers'} · ${r[3]}% ${ar?'من الإيرادات':'of revenue'}"><text x="${lw-8}" y="${y+rh/2+4}" text-anchor="end" class="${i===0||i===2?'lab':''}">${esc(ar?r[1]:r[0])}</text><rect x="${lw}" y="${y+rh*.18}" width="${r[2]*sc}" height="${rh*.26}" rx="4" fill="#4a4960"/><rect x="${lw}" y="${y+rh*.5}" width="${Math.max(2,r[3]*sc)}" height="${rh*.3}" rx="4" fill="${i===2?'#ff5a8a':'#a99bff'}"/><text x="${lw+Math.max(r[2],r[3])*sc+6}" y="${y+rh*.66}" class="lab num">${r[3]}%</text></g>`}).join('')+`<g transform="translate(${lw},${H-2})"><rect width="10" height="8" y="-8" fill="#4a4960"/><text x="14" y="0">${ar?'العملاء':'customers'}</text><rect x="90" width="10" height="8" y="-8" fill="#a99bff"/><text x="104" y="0">${ar?'الإيرادات':'revenue'}</text></g>`;
+  s.innerHTML=SEG.map((r,i)=>{const y=i*rh;return `<g data-tip="${esc(ar?r[1]:r[0])}: ${r[2]}% ${ar?'من العملاء':'of customers'} · ${r[3]}% ${ar?'من الإيرادات':'of revenue'}"><text x="${lw-8}" y="${y+rh/2+4}" text-anchor="end" class="${i===0||i===2?'lab':''}">${esc(ar?r[1]:r[0])}</text><rect x="${lw}" y="${y+rh*.18}" width="${r[2]*sc}" height="${rh*.26}" rx="4" fill="#5e3a5c"/><rect x="${lw}" y="${y+rh*.5}" width="${Math.max(2,r[3]*sc)}" height="${rh*.3}" rx="4" fill="${i===2?'#fffae8':'#c5948c'}"/><text x="${lw+Math.max(r[2],r[3])*sc+6}" y="${y+rh*.66}" class="lab num">${r[3]}%</text></g>`}).join('')+`<g transform="translate(${lw},${H-2})"><rect width="10" height="8" y="-8" fill="#5e3a5c"/><text x="14" y="0">${ar?'العملاء':'customers'}</text><rect x="90" width="10" height="8" y="-8" fill="#c5948c"/><text x="104" y="0">${ar?'الإيرادات':'revenue'}</text></g>`;
   tipOn('c1',s);
   const s2=svgOf('c2'),W2=s2.clientWidth,H2=s2.clientHeight,m={l:40,r:14,t:12,b:28},iw=W2-m.l-m.r,ih=H2-m.t-m.b;
   const X=i=>m.l+i/20*iw,Y=v=>m.t+ih-v/100*ih;
-  s2.innerHTML=[0,50,100].map(v=>`<line x1="${m.l}" x2="${W2-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#2a2a36"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end">${v}%</text>`).join('')+
-   `<path d="M${X(0)} ${Y(0)}${CURVE.map((v,i)=>'L'+X(i)+' '+Y(v)).join('')}L${X(20)} ${Y(0)}Z" fill="#5b47e8" fill-opacity=".45"/><path d="${CURVE.map((v,i)=>(i?'L':'M')+X(i)+' '+Y(v)).join('')}" fill="none" stroke="#a99bff" stroke-width="3"/>`+
-   `<line x1="${X(4)}" x2="${X(4)}" y1="${Y(0)}" y2="${Y(73.6)}" stroke="#fff" stroke-dasharray="4 4"/><circle cx="${X(4)}" cy="${Y(73.6)}" r="6" fill="#fff"/><text x="${X(4)+10}" y="${Y(73.6)+20}" class="lab">20% → 73.6%</text>`+
+  s2.innerHTML=[0,50,100].map(v=>`<line x1="${m.l}" x2="${W2-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#4a1f4a"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end">${v}%</text>`).join('')+
+   `<path d="M${X(0)} ${Y(0)}${CURVE.map((v,i)=>'L'+X(i)+' '+Y(v)).join('')}L${X(20)} ${Y(0)}Z" fill="#572854" fill-opacity=".45"/><path d="${CURVE.map((v,i)=>(i?'L':'M')+X(i)+' '+Y(v)).join('')}" fill="none" stroke="#c5948c" stroke-width="3"/>`+
+   `<line x1="${X(4)}" x2="${X(4)}" y1="${Y(0)}" y2="${Y(73.6)}" stroke="#fffae8" stroke-dasharray="4 4"/><circle cx="${X(4)}" cy="${Y(73.6)}" r="6" fill="#fffae8"/><text x="${X(4)+10}" y="${Y(73.6)+20}" class="lab">20% → 73.6%</text>`+
    [0,5,10,15,20].map(i=>`<text x="${X(i)}" y="${H2-8}" text-anchor="middle">${i*5}%</text>`).join('');
  }
  if(id==='del'){
   const s=svgOf('c1'),W=s.clientWidth,H=s.clientHeight,m={l:34,r:8,t:24,b:44},iw=W-m.l-m.r,ih=H-m.t-m.b,bw=iw/BUCK.length;
   const Y=v=>m.t+ih-(v/5)*ih;
-  s.innerHTML=[1,2,3,4,5].map(v=>`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#2a2a36"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end">${v}</text>`).join('')+
-   BUCK.map((b,i)=>{const x=m.l+i*bw,late=i>=4;return `<g data-tip="${esc(ar?b[1]:b[0])}: ${b[2]} ★ · ${b[3]}% ${ar?'نجمة واحدة':'1-star'}"><rect x="${x+bw*.15}" y="${Y(b[2])}" width="${bw*.7}" height="${m.t+ih-Y(b[2])}" rx="6" fill="${late?'#ff5a8a':'#5b47e8'}"/><text x="${x+bw/2}" y="${Y(b[2])-6}" text-anchor="middle" class="lab num">${b[2]}</text><text x="${x+bw/2}" y="${H-24}" text-anchor="middle">${esc((ar?b[1]:b[0]).split(' ')[W<560?1:0]||'')}</text><text x="${x+bw/2}" y="${H-8}" text-anchor="middle">${esc((ar?b[1]:b[0]).split(' ')[W<560?0:1]||'')}</text></g>`}).join('');
+  s.innerHTML=[1,2,3,4,5].map(v=>`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#4a1f4a"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end">${v}</text>`).join('')+
+   BUCK.map((b,i)=>{const x=m.l+i*bw,late=i>=4;return `<g data-tip="${esc(ar?b[1]:b[0])}: ${b[2]} ★ · ${b[3]}% ${ar?'نجمة واحدة':'1-star'}"><rect x="${x+bw*.15}" y="${Y(b[2])}" width="${bw*.7}" height="${m.t+ih-Y(b[2])}" rx="6" fill="${late?'#fffae8':'#572854'}"/><text x="${x+bw/2}" y="${Y(b[2])-6}" text-anchor="middle" class="lab num">${b[2]}</text><text x="${x+bw/2}" y="${H-24}" text-anchor="middle">${esc((ar?b[1]:b[0]).split(' ')[W<560?1:0]||'')}</text><text x="${x+bw/2}" y="${H-8}" text-anchor="middle">${esc((ar?b[1]:b[0]).split(' ')[W<560?0:1]||'')}</text></g>`}).join('');
   tipOn('c1',s);
-  hbars('c2',STAGE.map((r,i)=>[ar?r[1]:r[0],r[2],i===0]),100,v=>v+'%','#4a4960');
+  hbars('c2',STAGE.map((r,i)=>[ar?r[1]:r[0],r[2],i===0]),100,v=>v+'%','#5e3a5c');
  }
  // intro mini chart
  const mi=$('mini1'),W=mi.clientWidth,H=mi.clientHeight;if(W){const n=ORD.length,bw=W/n;
-  mi.innerHTML=ORD.map((v,i)=>`<rect x="${i*bw+bw*.15}" y="${H-(v/7500)*H*.9}" width="${bw*.7}" height="${(v/7500)*H*.9}" rx="2" fill="${ONT[i]<90?'#ff5a8a':'#5b47e8'}"/>`).join('')+`<path d="${ONT.map((v,i)=>(i?'L':'M')+(i*bw+bw/2)+' '+(H-((v-75)/25)*H*.9)).join('')}" fill="none" stroke="#fff" stroke-width="2"/>`}
+  mi.innerHTML=ORD.map((v,i)=>`<rect x="${i*bw+bw*.15}" y="${H-(v/7500)*H*.9}" width="${bw*.7}" height="${(v/7500)*H*.9}" rx="2" fill="${ONT[i]<90?'#fffae8':'#572854'}"/>`).join('')+`<path d="${ONT.map((v,i)=>(i?'L':'M')+(i*bw+bw/2)+' '+(H-((v-75)/25)*H*.9)).join('')}" fill="none" stroke="#fffae8" stroke-width="2"/>`}
 }
 function bubbles(){let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;let o='';
- const cols=['#a99bff','#5b47e8','#ff5a8a','#f4f3ff','#7d6bff'];
+ const cols=['#c5948c','#572854','#fffae8','#fffae8','#8f5e6b'];
  for(let i=0;i<26;i++){const x=r()*600,y=r()*360,rad=6+r()*34,c=cols[i%5];o+=`<circle cx="${x}" cy="${y}" r="${rad}" fill="${c}" fill-opacity="${.25+r()*.6}"><animate attributeName="cy" values="${y};${y-14};${y}" dur="${4+r()*4}s" repeatCount="indefinite"/></circle>`}
- o+='<path d="M300 110C306 160 320 174 370 180 320 186 306 200 300 250 294 200 280 186 230 180 280 174 294 160 300 110Z" fill="#fff"/>';
+ o+='<path d="M300 110C306 160 320 174 370 180 320 186 306 200 300 250 294 200 280 186 230 180 280 174 294 160 300 110Z" fill="#fffae8"/>';
  $('bubbles').innerHTML=matchMedia('(prefers-reduced-motion: reduce)').matches?o.replace(/<animate[^>]*>/g,''):o}
 function all(){texts();fields();cases();jobs();steps();creds();dash();bubbles()}
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;cur=+b.dataset.i;dash()});
@@ -460,12 +460,12 @@ if(window.THREE){
  const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const R=new THREE.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio||1,2));stage.appendChild(R.domElement);
  const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(34,1,.1,100);C.position.set(0,0,12);
- S.add(new THREE.HemisphereLight(0xe8e4ff,0x1a1040,.9));
+ S.add(new THREE.HemisphereLight(0xfffae8,0x24012f,.9));
  const k=new THREE.DirectionalLight(0xffffff,1.1);k.position.set(-4,6,8);S.add(k);
- const rim=new THREE.PointLight(0x8f7bff,2.2,30);rim.position.set(6,-3,4);S.add(rim);
+ const rim=new THREE.PointLight(0xc5948c,2.2,30);rim.position.set(6,-3,4);S.add(rim);
  const ring=new THREE.Group();S.add(ring);
  const N=54,RAD=2.75,geo=new THREE.CylinderGeometry(1.05,1.05,.16,56,1);
- const mat=new THREE.MeshStandardMaterial({color:0x7a68ff,roughness:.32,metalness:.08,emissive:0x1b1260});
+ const mat=new THREE.MeshStandardMaterial({color:0xc5948c,roughness:.32,metalness:.08,emissive:0x3a0f3f});
  for(let i=0;i<N;i++){const a=i/N*Math.PI*2,m=new THREE.Mesh(geo,mat);
   const piv=new THREE.Object3D();piv.rotation.z=a;ring.add(piv);
   m.position.set(RAD,0,0);m.rotation.set(Math.sin(a*2)*.55,0,.3+Math.cos(a*3)*.12);piv.add(m)}
@@ -484,5 +484,6 @@ if(window.THREE){
 }
 }
 </script>
+<script data-goatcounter="https://taifalotebi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
