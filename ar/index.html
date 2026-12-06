@@ -8,7 +8,7 @@
 <meta property="og:title" content="Taif Alotaibi — البيانات، جاهزة للقرار">
 <meta property="og:description" content="تحليل الأعمال · البيانات · الأداء. ملف أعمال مبني على الأدلة.">
 <meta property="og:type" content="profile">
-<meta name="theme-color" content="#f6f4ef">
+<meta name="theme-color" content="#0b0b10">
 <link rel="canonical" href="https://taifalotaibi.com/ar/">
 <link rel="alternate" hreflang="en" href="https://taifalotaibi.com/">
 <link rel="alternate" hreflang="ar" href="https://taifalotaibi.com/ar/">
@@ -25,7 +25,7 @@
 <meta name="robots" content="index, follow">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231c1d21'/%3E%3Ctext x='15' y='21.5' font-family='Georgia,serif' font-size='15' fill='%23f6f4ef' text-anchor='middle'%3ETA%3C/text%3E%3Ccircle cx='26.5' cy='26.5' r='2.2' fill='%236fb7b0'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;700&family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Taif Alotaibi","url":"https://taifalotaibi.com/ar/","inLanguage":"ar","email":"taifalotebi@gmail.com","sameAs":["https://www.linkedin.com/in/taif-alotebi"],"address":{"@type":"PostalAddress","addressLocality":"Jeddah","addressCountry":"SA"},"knowsAbout":["Business analysis","Data analysis","Business intelligence","Performance management","IT project coordination"]}</script>
 <style>
@@ -34,12 +34,11 @@
    PICTURE: 480 simulated records that physically sort themselves from a spreadsheet into a decision as you scroll
    COLOUR+TYPE: warm paper, charcoal ink, muted navy, soft grey; one deep-teal signal used only where a decision is made; Newsreader + Inter Tight
    LAYOUT: generous margins, hairline rules, the signal line (hairline + one dot) as the brand signature throughout */
-:root{color-scheme:light dark;
- --bg:light-dark(#f6f4ef,#121418);--bg2:light-dark(#efece5,#181b20);--card:light-dark(#fbfaf7,#171a1f);
- --ink:light-dark(#1c1d21,#ecebe6);--navy:light-dark(#2b3a55,#9db0d0);--mut:light-dark(#5d5f66,#a5a7ad);--dim:light-dark(#8b8d93,#7b7e86);
- --soft:light-dark(#bdb9af,#4b4e57);--line:light-dark(#dcd8ce,#2a2d34);--acc:light-dark(#2f7a76,#6fb7b0);
- --serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Inter Tight","Helvetica Neue",Arial,sans-serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;
+ --bg:#0b0b10;--bg2:#121219;--card:#15151d;
+ --ink:#f4f3ff;--navy:#a99bff;--mut:#b4b3c6;--dim:#8a89a0;
+ --soft:#4a4960;--line:#2a2a36;--acc:#a99bff;--vi:#5b47e8;
+ --serif:"Sora","Readex Pro",system-ui,sans-serif;--sans:"Sora","Readex Pro",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:90px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.62 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 0}
@@ -585,7 +584,7 @@ button.hbr{cursor:pointer}button.hbr:hover{background:var(--bg2)}
 @media(max-width:560px){.tools .langsw [aria-current],.tools .langsw span{display:none}}
 
 /* ---------- Arabic typography and RTL refinements ---------- */
-:root{--serif:"Newsreader","Noto Naskh Arabic",Georgia,serif;--sans:"Inter Tight","IBM Plex Sans Arabic","Helvetica Neue",Arial,sans-serif}
+:root{--serif:"Readex Pro","Sora",system-ui,sans-serif;--sans:"Readex Pro","Sora",system-ui,sans-serif}
 body{line-height:1.85}
 *{letter-spacing:0!important}
 em,i,.slogan,footer .wm em{font-style:normal}
@@ -621,6 +620,23 @@ input,textarea{text-align:right}
 .dx-path b,.dx-grid4 h3,.dx-fh h3,.dx-rl h3{line-height:1.4}.dx-k b{line-height:1.25}
 .dx-tip span{gap:18px}
 </style>
+<style>
+/* deck theme: black slides, electric violet pills, white sparkles */
+h1,h2,h3{font-weight:700!important;letter-spacing:-.02em}
+.btn,.chip,.sel,.rmode,.menu-btn{border-radius:999px!important}
+.btn.pri{background:#5b47e8!important;border-color:#5b47e8!important;color:#fff!important;box-shadow:3px 3px 0 #fff}
+.chip[aria-pressed=true]{background:#5b47e8!important;border-color:#5b47e8!important;color:#fff!important}
+.sig span{background:#5b47e8;color:#fff;border-radius:999px;padding:3px 12px;box-shadow:2px 2px 0 #fff}
+.sig .ln b{background:none!important;width:auto;height:auto;top:-12px;margin-left:-8px;color:#fff;font-size:18px}.sig .ln b::before{content:"✦"}
+.mono{border-radius:50%;border-color:#a99bff}.mono::after{background:#5b47e8}
+.slogan{color:#a99bff!important}.ledger b{font-weight:700!important}
+.hero::after{content:"";position:absolute;inset-inline-end:6vw;bottom:9vh;width:70px;height:70px;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='white' d='M50 0C54 36 64 46 100 50 64 54 54 64 50 100 46 64 36 54 0 50 36 46 46 36 50 0Z'/%3E%3C/svg%3E");pointer-events:none}
+.pagehead h1::after{content:" ✦";color:#a99bff;font-size:.5em;vertical-align:middle}
+.dx-path li,.dx-path button{min-width:0;overflow-wrap:anywhere}
+.deckl{display:inline-flex;align-items:center;gap:6px;background:#5b47e8;color:#fff;border-radius:999px;padding:8px 16px;font:600 14px var(--sans);text-decoration:none;white-space:nowrap;box-shadow:2px 2px 0 #fff}
+@media(max-width:760px){.deckl{font-size:0!important;padding:0;width:40px;height:40px;justify-content:center}.deckl::before{content:"✦";font-size:18px;color:#fff}}
+@media(max-width:560px){.brand .nm{display:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#view">انتقل إلى المحتوى</a>
@@ -629,7 +645,8 @@ input,textarea{text-align:right}
   <a class="brand" href="#home" aria-label="Taif Alotaibi، الصفحة الرئيسية"><span class="mono" aria-hidden="true">TA</span><span class="nm">Taif Alotaibi</span></a>
   <nav class="nav" id="nav" aria-label="التنقل الرئيسي"></nav>
   <div class="tools">
-   <nav class="langsw" aria-label="اللغة"><a href="../" data-lang="en" data-base="../" hreflang="en" lang="en">EN</a><span aria-hidden="true">|</span><a href="./" data-lang="ar" data-base="./" hreflang="ar" lang="ar" aria-current="true">العربية</a></nav>
+   <a class="deckl" href="../">✦ ملف الأعمال</a>
+   <nav class="langsw" aria-label="اللغة"><a href="../app.html" data-lang="en" data-base="../app.html" hreflang="en" lang="en">EN</a><span aria-hidden="true">|</span><a href="./" data-lang="ar" data-base="./" hreflang="ar" lang="ar" aria-current="true">العربية</a></nav>
    <label class="lens" for="role"><span>اعرض لدور</span><select aria-label="اعرض لدور" id="role" class="sel"></select></label>
    <button class="rmode" id="recBtn" type="button">ملخص<span class="long"> الـ 30 ثانية</span></button>
    <button class="menu-btn" id="menuBtn" type="button" aria-label="فتح القائمة" aria-expanded="false"><span></span><span></span></button>
@@ -642,7 +659,7 @@ input,textarea{text-align:right}
  <nav id="mnavLinks" aria-label="قائمة الجوال"></nav>
  <label class="lbl" for="role2">اعرض لدور</label>
  <select id="role2" class="sel" style="max-width:320px;min-height:48px"></select>
- <nav class="langsw" aria-label="اللغة"><a href="../" data-lang="en" data-base="../" hreflang="en" lang="en">EN</a><span aria-hidden="true">|</span><a href="./" data-lang="ar" data-base="./" hreflang="ar" lang="ar" aria-current="true">العربية</a></nav>
+ <nav class="langsw" aria-label="اللغة"><a href="../app.html" data-lang="en" data-base="../app.html" hreflang="en" lang="en">EN</a><span aria-hidden="true">|</span><a href="./" data-lang="ar" data-base="./" hreflang="ar" lang="ar" aria-current="true">العربية</a></nav>
 </div>
 <main id="view" tabindex="-1"></main>
 <footer>
@@ -671,23 +688,27 @@ const PROFILE={
 };
 const EXPERIENCE=[
  {id:'bma',stage:'data',title:'محللة إدارة أعمال · تحليلات البيانات والأداء',org:'⁦Haji Husein Alireza & Co. Ltd.⁩، جدة',dates:'أغسطس 2025 – نوفمبر 2025',
-  lead:'تحليلات مؤشرات الأداء والأداء، ولوحات مؤشرات الأداء والتقارير الإدارية للمالية والعمليات وتقنية المعلومات، إلى جانب حوكمة تقنية المعلومات، وضبط التغيير عبر المجلس الاستشاري للتغيير، ودعم مشاريع تقنية المعلومات. جاء المنصب بترقية من أخصائية إدارة تقنية المعلومات.',
+  lead:'تحليلات مؤشرات الأداء والأداء، ولوحات مؤشرات الأداء والتقارير الإدارية للمالية والعمليات وتقنية المعلومات، إلى جانب حوكمة تقنية المعلومات، وضبط التغيير عبر المجلس الاستشاري للتغيير، ودعم مشاريع تقنية المعلومات. انتقلت إلى هذا الدور بعد برنامج تمهير في قسم تقنية المعلومات.',
   groups:[
    ['مؤشرات الأداء وتحليلات الأداء',['بنيت لوحات مؤشرات الأداء وحدّثتها في Power BI وTableau وExcel، مع تنبيهات ترصد المؤشرات التي تبتعد عن مستهدفاتها.','حلّلت الاتجاهات والانحرافات، وحدّدت فجوات الأداء، وحوّلت النتائج إلى تقارير للإدارة العليا والإدارة التنفيذية.','تابعت الأداء الاستراتيجي والتشغيلي، ودعمت إطار مؤشرات الأداء وحوكمته.','تابعت أداء الموظفين، ودعمت الإبلاغ عن الحوادث.']],
    ['تحليل الأعمال وتحسين العمليات',['عملت مع المالية والعمليات وتقنية المعلومات على تقارير الأداء وتحسينه.','دعمت مبادرات تحسين العمليات.','دعمت تحسين إجراءات المشتريات وإدارة الموردين.']],
    ['حوكمة تقنية المعلومات والتغيير والمشاريع',['شاركت في أعمال المجلس الاستشاري للتغيير (CAB)، بدعم تقييم مخاطر التغيير وتحليل الأثر وضبط التغيير.','دعمت سياسات حوكمة تقنية المعلومات وإجراءاتها.','دعمت أنشطة إدارة مشاريع تقنية المعلومات.']]
   ],skills:['powerbi','tableau','excel','kpi','perfrep','variance','monitor','viz','stake','procimp','vendor','change','itgov','raid','plan']},
- {id:'ita',stage:'it',title:'أخصائية إدارة تقنية المعلومات',org:'⁦Haji Husein Alireza & Co. Ltd.⁩، جدة',dates:'فبراير 2025 – يوليو 2025',
+ {id:'ita',stage:'it',title:'أخصائية إدارة تقنية المعلومات',org:'⁦Haji Husein Alireza & Co. Ltd.⁩، جدة · برنامج تمهير',dates:'فبراير 2025 – يوليو 2025',
   lead:'إدارة تقنية المعلومات ودعم المستخدمين، وأولى أعمال التقارير التي قادت إلى دور المحللة.',
   groups:[['عمليات تقنية المعلومات',['قدّمت خدمات إدارة تقنية المعلومات والدعم الفني، بما في ذلك إدارة الأجهزة والأصول.','حدّدت متطلبات البرمجيات وأنظمة التشغيل، ونفّذت الصيانة الوقائية.','أعددت التوثيق الفني والتقارير باستخدام Power BI وExcel.']]],skills:['sysan','powerbi','excel','sdlc']},
- {id:'coop',stage:'edu',title:'التدريب التعاوني',org:'Smart Methods',dates:'2021',lead:'تدريب تعاوني خلال دراسة بكالوريوس نظم المعلومات.',groups:[['التدريب',['تدريب تعاوني في نظم المعلومات.']]],skills:[]}
+ {id:'coop',stage:'edu',title:'التدريب التعاوني الصيفي',org:'مؤسسة الأساليب الذكية، مكة المكرمة',dates:'يونيو – أغسطس 2021',lead:'تدريب تعاوني خلال دراسة بكالوريوس نظم المعلومات.',groups:[['التدريب',['320 ساعة تدريب تعاوني في نظم المعلومات، أنجزت خلالها 4 مهام.']]],skills:[]}
 ];
 const CERTS=[
- {name:'IBM Business Analyst Professional Certificate',issuer:'IBM، عبر Coursera',year:'',skills:['req','stories','bpmn','stake']},
- {name:'Business Analytics',issuer:'Harvard Business School Online',year:'',skills:['story','variance','kpi']},
- {name:'Asana Workflow Specialist',issuer:'Asana',year:'',skills:['plan']}
+ {name:'شهادة Business Analytics',issuer:'Harvard Business School Online',year:'2026',skills:['story','variance','kpi','analysis']},
+ {name:'شهادة SAP المهنية لمحلل الأعمال',issuer:'Coursera · شارة Credly',year:'2026',skills:['erp','req']},
+ {name:'شهادة SAP المهنية لمستشار التقنية',issuer:'Coursera · شارة Credly',year:'2026',skills:['erp','sysan']},
+ {name:'شهادة IBM المهنية لمحلل الأعمال',issuer:'IBM، عبر Coursera',year:'2026',skills:['req','bpmn','stake','plan','viz','analysis']},
+ {name:'Oracle Fusion Cloud Applications CX Process Essentials Certified (Rel 1)',issuer:'Oracle University',year:'2025',skills:['erp','procimp','sysan']},
+ {name:'Asana Workflow Specialist',issuer:'Asana · صالحة حتى يونيو 2026',year:'2025',skills:['plan']},
+ {name:'عضوية الهيئة السعودية للمهندسين، أخصائي نظم معلومات',issuer:'الهيئة السعودية للمهندسين',year:'2024–2025',skills:['sysan']}
 ];
-const TRAINING=['PMP Exam Preparation Training · PM-Tricks (برنامج تدريبي، وليس شهادة PMI)','Business Analyst Virtual Experience · Misk Skills بالشراكة مع Boston Consulting Group'];
+const TRAINING=['Excel: إتقان الجداول المحورية ولوحات المعلومات والتقارير · LinkedIn Learning، 2026','تجربة العمل الافتراضي في تحليل الأعمال، 7 ساعات · مسك مع BCG، 2026','دورة SDLC وإدارة المشاريع، 12 ساعة · مهارات المستقبل، وزارة الاتصالات وتقنية المعلومات، أكاديمية إمداد، 2025','التحضير لاختبار PMP، 35 ساعة · PM-Tricks، 2025 (تدريب، وليس شهادة PMI)','شهادة إنجاز في الذكاء الاصطناعي · سدايا، 2025','إدارة المخزون والمشتريات (سلاسل الإمداد) · ريادة، 2024','تكريم عن مشروع «مُصافاة» · معرض المشاريع الريادية، جامعة أم القرى، 2023','مسار تطوير الويب · Udacity، منحة Egypt FWD، 2022','هاكاثون «سوشلثون» للتنمية الاجتماعية · وزارة الموارد البشرية مع وزارة الاتصالات، 2021','أخلاقيات البيانات الضخمة والذكاء الاصطناعي، 6 ساعات · جامعة أم القرى، 2021','برنامج مسك «طريق المستقبل» للإعداد الوظيفي · مؤسسة مسك، 2020','Tracking Hackers، ساعتان · TechCampus، 2020'];
 const MEMBERSHIP='';
 const DOMAINS=[
   {id:'ba',label:'تحليل الأعمال',line:'تأطير المشكلة وتحديد المتطلبات قبل أن يبدأ أي تنفيذ.',tools:['BPMN 2.0']},
@@ -695,7 +716,7 @@ const DOMAINS=[
   {id:'perf',label:'إدارة الأداء',line:'اختيار المقاييس القليلة التي تغيّر السلوك، ومتابعتها.',tools:['Power BI','Excel']},
   {id:'pm',label:'إدارة المشاريع',line:'إبقاء النطاق والمخاطر والحالة واضحة وصادقة.',tools:['Asana','Trello']},
   {id:'gov',label:'حوكمة تقنية المعلومات',line:'تحديد التغييرات التي تمضي، وعلى أي دليل.',tools:['آلية المجلس الاستشاري للتغيير (CAB)']},
-  {id:'tech',label:'التقنية',line:'فهم الأنظمة التي تقوم عليها أعمال المنشأة.',tools:['بكالوريوس نظم المعلومات','إدارة تقنية المعلومات والدعم الفني']}
+  {id:'tech',label:'التقنية',line:'فهم الأنظمة التي تقوم عليها أعمال المنشأة.',tools:['بكالوريوس نظم المعلومات','إدارة تقنية المعلومات والدعم الفني','Oracle Fusion Cloud CX','SAP']}
 ];
 // [id, label, domain, listed in my capabilities (1/0), JD keywords]
 const SKILLS=[
@@ -917,7 +938,7 @@ const SPARK={"p1":[136943.0,283562.0,425618.0,405849.0,582711.0,499652.0,578754.
 const STORY={"months":["2017-01","2017-02","2017-03","2017-04","2017-05","2017-06","2017-07","2017-08","2017-09","2017-10","2017-11","2017-12","2018-01","2018-02","2018-03","2018-04","2018-05","2018-06","2018-07","2018-08"],"r":[[0,14,0,2],[0,12,0,3],[0,15,0,4],[0,14,1,3],[1,19,1,3],[0,10,1,3],[0,13,0,4],[0,13,0,1],[0,10,1,3],[0,14,0,3],[0,13,1,4],[0,12,1,3],[1,3,1,4],[1,19,1,3],[0,14,0,1],[0,9,0,3],[0,14,1,3],[0,13,0,3],[0,7,0,3],[0,11,1,1],[0,13,1,3],[0,16,0,3],[0,6,1,1],[0,13,1,4],[0,0,1,3],[1,10,0,3],[0,6,1,1],[0,10,0,3],[0,15,0,1],[0,10,1,3],[0,13,0,3],[0,4,0,3],[1,10,1,3],[0,19,0,3],[0,14,0,3],[0,10,1,3],[0,12,1,3],[1,10,1,4],[0,13,1,3],[0,18,1,3],[0,13,0,1],[0,15,1,3],[0,10,0,3],[0,14,1,3],[0,3,1,3],[0,16,1,1],[0,14,1,3],[1,10,0,3],[0,10,1,3],[0,19,1,2],[1,9,0,3],[1,1,1,3],[0,12,0,4],[0,11,1,3],[0,14,0,3],[0,16,0,3],[1,9,1,4],[1,19,0,3],[1,10,0,3],[0,12,1,1],[0,12,1,3],[0,8,1,3],[0,12,0,4],[1,19,1,3],[0,3,1,3],[0,14,1,3],[0,11,0,4],[0,13,1,4],[0,7,0,4],[0,14,1,0],[0,8,1,1],[0,13,1,3],[0,15,1,1],[0,14,0,3],[1,11,1,2],[0,14,1,3],[0,3,1,1],[0,14,0,3],[0,4,1,3],[0,11,1,3],[0,13,1,1],[0,14,1,3],[0,12,1,3],[0,10,1,3],[1,13,1,3],[0,12,1,3],[0,11,1,3],[0,12,1,3],[0,11,0,4],[0,14,1,1],[0,6,1,3],[0,14,0,4],[0,18,1,3],[0,13,0,4],[1,12,1,3],[0,10,0,4],[0,18,0,3],[0,14,1,3],[0,7,0,3],[0,13,0,2],[0,10,0,1],[0,8,0,3],[0,11,0,3],[0,12,1,4],[0,16,0,3],[0,4,1,3],[0,16,0,3],[0,10,1,3],[0,8,0,1],[0,12,0,3],[1,7,1,3],[0,10,0,3],[0,8,1,1],[0,16,0,2],[0,13,0,3],[0,3,1,1],[0,14,0,4],[1,14,1,3],[0,16,0,3],[0,13,1,3],[0,7,1,1],[0,15,1,4],[0,4,0,3],[0,13,0,3],[0,10,1,1],[0,10,0,3],[0,14,1,3],[0,14,1,3],[0,17,1,1],[0,2,1,3],[0,14,1,3],[0,19,0,3],[1,16,1,3],[0,13,1,3],[0,10,1,3],[0,14,1,1],[0,10,0,3],[0,11,0,3],[0,13,1,3],[0,15,1,3],[0,2,0,4],[0,6,0,3],[0,9,0,4],[0,15,1,3],[1,14,1,3],[0,16,0,3],[0,14,1,3],[0,6,1,3],[0,13,1,0],[0,10,1,3],[0,11,0,3],[0,9,1,3],[1,10,1,4],[0,14,1,3],[0,16,0,4],[0,10,0,4],[0,16,0,3],[0,8,1,4],[0,14,0,1],[0,17,1,4],[0,16,1,3],[0,14,1,1],[0,14,1,3],[0,11,0,4],[0,14,0,1],[0,16,1,3],[0,16,1,3],[1,14,0,3],[0,10,1,3],[1,19,0,3],[0,13,0,0],[0,14,0,3],[0,18,1,3],[2,18,0,3],[1,18,1,3],[1,10,1,3],[0,14,1,3],[0,13,1,3],[0,16,0,1],[0,10,0,3],[1,11,0,3],[0,13,0,3],[0,14,0,1],[0,3,0,1],[0,14,1,3],[0,12,1,4],[0,10,1,3],[0,8,0,1],[0,12,0,1],[0,13,1,3],[0,9,0,3],[1,13,1,2],[0,14,1,3],[0,11,0,3],[0,14,1,3],[0,14,0,2],[0,11,0,3],[0,10,1,4],[0,13,0,3],[0,14,1,3],[0,14,0,1],[0,13,1,1],[0,6,0,1],[0,13,0,1],[0,10,1,4],[0,14,1,3],[0,10,0,3],[0,7,0,3],[1,16,0,3],[1,8,0,3],[0,14,0,1],[0,13,0,3],[0,16,1,3],[0,14,1,3],[0,10,1,3],[1,15,0,3],[0,13,0,3],[0,17,0,1],[0,11,1,3],[0,13,0,4],[1,10,1,3],[0,14,0,4],[0,10,1,3],[0,11,0,3],[0,19,1,3],[0,12,1,3],[0,10,0,3],[0,13,0,3],[0,13,1,3],[0,14,1,3],[0,12,1,3],[0,2,0,4],[1,19,0,3],[0,3,1,3],[0,15,0,3],[0,8,0,3],[0,10,0,4],[0,14,1,3],[0,14,0,4],[0,19,1,3],[0,15,0,3],[0,10,1,4],[1,10,0,3],[0,14,0,2],[0,12,0,3],[0,14,1,3],[0,19,0,3],[0,19,1,3],[0,8,0,2],[0,19,1,1],[0,12,1,0],[0,2,0,4],[0,16,0,0],[0,14,0,3],[0,10,1,3],[1,9,1,3],[1,2,0,3],[1,11,0,3],[0,14,1,3],[0,10,0,3],[1,10,1,3],[1,3,1,3],[0,14,1,3],[0,13,1,3],[0,10,0,2],[0,18,0,3],[0,14,1,1],[0,18,0,3],[0,11,1,3],[0,3,0,3],[0,6,1,1],[0,13,0,1],[0,14,0,3],[0,11,1,3],[0,14,0,1],[1,13,0,4],[0,13,1,1],[0,7,0,3],[0,13,1,4],[0,7,0,3],[2,19,0,3],[0,10,1,1],[0,13,0,1],[1,4,1,3],[1,8,1,3],[0,15,1,1],[0,1,0,4],[1,7,0,3],[0,12,1,3],[0,16,1,3],[0,14,0,4],[0,12,0,4],[0,14,1,3],[0,2,1,3],[0,14,0,3],[0,16,1,3],[0,12,0,4],[0,10,0,2],[0,16,1,3],[0,14,1,3],[0,14,1,4],[0,10,0,3],[0,19,0,3],[0,11,0,3],[0,10,1,3],[0,13,0,1],[0,14,1,4],[0,10,0,1],[0,8,1,3],[0,16,0,3],[0,13,1,1],[0,13,1,1],[1,19,1,3],[0,14,0,4],[0,16,1,3],[1,18,0,3],[0,18,0,3],[0,19,1,2],[1,14,1,4],[0,6,0,3],[0,18,0,3],[0,11,1,3],[0,14,0,2],[1,11,0,3],[0,4,0,3],[0,13,1,3],[0,16,1,3],[0,14,1,1],[0,12,0,4],[0,14,1,1],[1,10,0,3],[0,14,0,1],[0,13,1,4],[0,10,0,3],[0,13,1,1],[0,12,0,4],[1,13,1,2],[0,11,1,3],[0,14,1,1],[0,13,0,4],[0,11,0,1],[0,14,0,3],[0,13,0,3],[0,10,1,3],[0,9,1,3],[0,10,1,3],[0,15,0,1],[0,14,1,1],[0,14,0,4],[0,13,1,0],[1,19,1,3],[0,14,1,3],[0,14,1,1],[0,14,0,3],[0,13,1,3],[0,13,0,4],[0,13,0,3],[0,10,0,3],[0,12,0,3],[0,13,1,3],[1,9,0,3],[0,10,0,4],[0,13,0,3],[0,10,0,3],[0,19,1,3],[1,19,0,3],[0,14,0,3],[1,19,1,3],[1,19,0,3],[0,13,1,2],[0,13,1,3],[0,13,1,2],[0,16,1,4],[0,12,1,4],[0,15,0,3],[0,10,0,3],[0,6,1,4],[0,15,1,3],[0,14,0,3],[0,13,0,3],[0,13,1,3],[0,16,0,4],[0,7,0,1],[0,11,1,3],[0,13,0,3],[0,11,0,3],[0,10,0,3],[0,14,0,4],[1,3,1,1],[1,12,0,3],[0,16,0,4],[0,14,0,3],[0,14,0,1],[1,18,1,3],[0,3,0,0],[0,19,1,2],[0,16,1,2],[0,13,1,3],[0,11,1,3],[0,10,0,3],[1,15,1,3],[0,13,1,1],[1,11,1,3],[0,14,0,3],[0,2,0,3],[0,16,0,3],[0,11,1,3],[0,15,0,1],[0,14,1,3],[1,13,0,3],[0,3,0,3],[0,5,0,3],[0,9,0,1],[0,5,1,3],[1,15,1,3],[0,14,1,3],[1,16,1,3],[0,10,0,2],[0,14,0,4],[0,17,0,3],[1,18,0,3],[0,10,1,3],[0,14,1,1],[0,15,1,3],[1,14,1,3],[0,8,0,3],[0,15,1,3],[0,13,1,3],[0,3,0,3],[0,14,0,4],[0,10,1,3],[2,12,0,4],[0,13,1,3],[0,3,0,1],[0,16,0,3],[0,8,1,3],[0,3,0,1],[0,8,0,3],[0,14,0,3],[0,16,0,3],[0,6,1,1],[0,13,1,2],[1,18,0,4],[1,10,1,3],[0,14,1,3],[0,14,0,3],[0,12,1,4],[0,12,1,0],[0,10,0,3],[0,6,1,3],[0,13,0,3],[0,16,0,3],[0,14,1,2],[0,14,0,1],[0,10,0,3],[0,14,0,1],[0,14,1,3],[0,13,1,3],[0,10,1,0],[0,14,1,3],[0,14,1,3],[0,14,1,2],[0,14,1,3],[1,9,0,3],[0,14,1,3],[0,10,1,3],[1,18,1,3],[0,15,1,1],[0,14,0,3],[0,14,0,2],[0,12,1,1],[0,16,0,1],[0,2,1,1],[1,11,0,3],[1,19,0,3],[0,10,0,3],[0,10,1,3],[0,12,0,3],[0,10,0,3],[0,13,0,3]]};
 /* ---------- palette for drawn graphics (follows the viewer's theme) ---------- */
 const isDark=()=>{const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches};
-const PAL=()=>isDark()?{bg:'#121418',card:'#171a1f',ink:'#ecebe6',navy:'#9db0d0',mut:'#a5a7ad',dim:'#7b7e86',soft:'#4b4e57',line:'#2a2d34',acc:'#6fb7b0'}:{bg:'#f6f4ef',card:'#fbfaf7',ink:'#1c1d21',navy:'#2b3a55',mut:'#5d5f66',dim:'#8b8d93',soft:'#bdb9af',line:'#dcd8ce',acc:'#2f7a76'};
+const PAL=()=>({bg:'#0b0b10',card:'#15151d',ink:'#f4f3ff',navy:'#a99bff',mut:'#b4b3c6',dim:'#8a89a0',soft:'#4a4960',line:'#2a2a36',acc:'#ff5a8a'});
 const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
 const mix=(a,b,f)=>{const A=hx(a),B=hx(b);return`rgb(${A.map((v,i)=>Math.round(v+(B[i]-v)*f)).join(',')})`};
 const LET='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
@@ -1270,7 +1291,7 @@ function recRender(){
   const R=ROLES[S.role],sk=R.skills.filter(has).sort((a,b)=>evCount(b)-evCount(a)).slice(0,6),pr=byRole(projects()).slice(0,3),b=EXPERIENCE[0];
   $('#recSheet').innerHTML=`<div class="bar"><span class="mono" aria-hidden="true">TA</span><h2 id="recTitle">ملخص الـ 30 ثانية</h2><select class="sel" id="role3" aria-label="الدور">${roleOpts}</select><div class="timer" aria-hidden="true"><i></i><b></b></div><button class="btn sm" id="recClose">إغلاق</button></div>
   <div class="rgrid">
-   <section class="s7"><div class="q">من أنا</div><p style="font:400 clamp(24px,2.8vw,34px)/1.45 var(--serif);margin:0 0 12px">Taif Alotaibi. ${esc(R.label)} في جدة، بخبرة في مؤشرات الأداء والتقارير وحوكمة تقنية المعلومات.</p><p class="mut" style="margin:0">بكالوريوس نظم المعلومات من ⁦Umm Al-Qura University⁩ عام 2023. محللة إدارة أعمال في ⁦Haji Husein Alireza &amp; Co.⁩، بعد ترقية من أخصائية إدارة تقنية المعلومات.</p></section>
+   <section class="s7"><div class="q">من أنا</div><p style="font:400 clamp(24px,2.8vw,34px)/1.45 var(--serif);margin:0 0 12px">Taif Alotaibi. ${esc(R.label)} في جدة، بخبرة في مؤشرات الأداء والتقارير وحوكمة تقنية المعلومات.</p><p class="mut" style="margin:0">بكالوريوس نظم المعلومات من ⁦Umm Al-Qura University⁩ عام 2023. محللة إدارة أعمال في ⁦Haji Husein Alireza &amp; Co.⁩، بعد برنامج تمهير في قسم تقنية المعلومات.</p></section>
    <section class="s5"><div class="q">ما أفعله</div><p style="margin:0">${esc(PROFILE.statement)}</p></section>
    <section class="s5"><div class="q">ما أستطيع فعله، مرتبًا حسب الأدلة</div>${sk.map(s=>{const n=evCount(s);return`<div style="display:grid;grid-template-columns:minmax(0,1fr) 90px;gap:10px;align-items:center;padding:7px 0;font-size:15px;border-bottom:1px solid var(--line)"><span>${esc(SK[s].label)}</span><span class="meter" style="margin:0"><i style="width:${Math.min(100,n*25)}%"></i></span></div>`}).join('')}<p class="mut sm" style="margin:10px 0 0">الطول = عدد المشاريع ودراسات الحالة والأدوار التي تُظهر المهارة.</p></section>
    <section class="s7"><div class="q">الإثبات</div>${pr.map(p=>`<a class="proofrow" href="#project-${p.id}" data-close><span><b style="font:400 19px var(--serif)">${t(p.title)}</b><br><span class="mut sm">${t(p.outcome)}</span></span>${tagOf(p)}</a>`).join('')}</section>
