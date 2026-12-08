@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الموارد البشرية · لوحات طيف العتيبي</title><meta name="description" content="لوحة بيانات تفاعلية: الموارد البشرية (HR & Saudization), بيانات تجريبية.">
+<meta name="theme-color" content="#24012f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+</head><body><main class="wrap">
+<div class="bar"><a href="../">← العودة للبورتفوليو</a><nav aria-label="لوحات البيانات"><a href="./">كل اللوحات</a><a href="store.html">متجر إلكتروني</a><a href="restaurants.html">مطاعم جدة</a><a href="hr.html" aria-current="page">الموارد البشرية</a></nav></div>
+<div class="pf" dir="rtl" lang="ar">
+  <header class="pf-hero" id="hero">
+    <div class="pf-hero-copy">
+      <span class="pf-chip"><i></i>دراسة حالة · تحليلات الموارد البشرية</span>
+      <h1 class="pf-title pf-kufi">كم تبعد الشركة عن <em>مستهدف السعودة</em>؟</h1>
+      <p class="pf-en">HR analytics and Saudization · mid-size Saudi company · 2025 (sample data)</p>
+      <p class="pf-lead">كل مربع يمثل 1% من الموظفين الحاليين. المربعات الملونة سعوديون، والمربعات بإطار أحمر هي الفجوة حتى المستهدف الداخلي <b data-draw="target-a">—</b>. النسبة الآن <b data-draw="lead-sr" data-source="kpis" data-field="saudization" data-row="0" class="dash-skeleton">—</b>، وأبعد إدارة عن المستهدف هي <b data-draw="low-dept" data-source="lowdept" data-field="department" data-row="0" class="dash-skeleton">—</b>.</p>
+      <div class="pf-tools"><span>Power BI</span><span>Excel</span><span>DAX</span><span>HR KPIs</span></div>
+    </div>
+    <div class="pf-hero-viz" id="company-waffle">
+      <div class="pf-chart" data-draw="hero-waffle" data-source="kpis"></div>
+    </div>
+  </header>
+
+  <div class="pf-steps" id="story">
+    <section class="pf-step pf-rise"><h3>المشكلة</h3><p>الموارد البشرية تحسب السعودة ودوران الموظفين يدوياً كل شهر من كشوف Excel، ولا ترى بسرعة أي إدارة تحتاج تدخلاً.</p></section>
+    <section class="pf-step pf-rise"><h3>ما بنيته</h3><p>نموذج بيانات للموظفين يحسب العدد الحالي والسعودة والدوران والغياب وتقييم الأداء، مع فلتر للإدارات ومقارنة بالمستهدف.</p></section>
+    <section class="pf-step pf-rise"><h3>النتيجة</h3><p>متابعة شهرية للسعودة قبل أن تؤثر على نطاق المنشأة، وخطط استبقاء وتوظيف موجهة للإدارات الأعلى دوراناً.</p></section>
+  </div>
+
+  <div class="pf-sec" id="filters">
+    <h2 class="pf-kufi">نبض الفريق<small>اختر إدارة لتتغير الأرقام والرسوم معها</small></h2>
+    <div class="pf-seg" role="group" aria-label="الإدارة">
+      <button type="button" data-dept="">الكل</button>
+      <button type="button" data-dept="المبيعات">المبيعات</button>
+      <button type="button" data-dept="العمليات">العمليات</button>
+      <button type="button" data-dept="تقنية المعلومات">التقنية</button>
+      <button type="button" data-dept="المالية">المالية</button>
+      <button type="button" data-dept="الموارد البشرية">الموارد البشرية</button>
+      <button type="button" data-dept="خدمة العملاء">خدمة العملاء</button>
+    </div>
+  </div>
+
+  <div class="pf-kpis" id="kpis">
+    <div class="pf-kpi"><div class="k">الموظفون الحاليون</div><div class="v dash-skeleton" data-draw="k-hc" data-source="kpis" data-field="headcount" data-row="0">—</div><div class="s">نسبة الموظفات <span data-draw="k-female" data-source="kpis" data-field="female_share" data-row="0">—</span></div></div>
+    <div class="pf-kpi"><div class="k">نسبة السعودة</div><div class="v dash-skeleton" data-draw="k-sr" data-source="kpis" data-field="saudization" data-row="0">—</div><div class="s">المستهدف الداخلي <span data-draw="target-b">—</span></div></div>
+    <div class="pf-kpi"><div class="k">معدل الدوران في 2025</div><div class="v dash-skeleton" data-draw="k-to" data-source="kpis" data-field="turnover" data-row="0">—</div><div class="s"><span data-draw="k-exits" data-source="kpis" data-field="exits" data-row="0">—</span> حالة مغادرة هذا العام</div></div>
+    <div class="pf-kpi"><div class="k">متوسط أيام الغياب</div><div class="v dash-skeleton" data-draw="k-abs" data-source="kpis" data-field="avg_absence" data-row="0">—</div><div class="s">يوم لكل موظف حالي</div></div>
+  </div>
+
+  <div class="pf-bento">
+    <div class="pf-card c7" id="dept-waffles">
+      <h3>السعودة في كل إدارة</h3>
+      <div class="sub">مربع لكل 1% من موظفي الإدارة. الإطار الأحمر يبين المسافة إلى المستهدف</div>
+      <div class="pf-legend"><span><i data-swatch="0"></i>سعودي</span><span><i style="background:var(--cds-chart-grid)"></i>غير سعودي</span><span><i style="box-shadow: inset 0 0 0 1.5px var(--cds-chart-status-critical)"></i>فجوة حتى المستهدف</span></div>
+      <div class="pf-chart" data-draw="waffles" data-source="bydept"></div>
+    </div>
+    <div class="pf-card c5" id="flows">
+      <h3>التعيينات والمغادرات شهرياً</h3>
+      <div class="sub">فوق الخط تعيينات، وتحته مغادرات</div>
+      <div class="pf-legend"><span><i data-swatch="0"></i>تعيينات</span><span><i data-swatch="1"></i>مغادرات</span></div>
+      <div class="pf-chart" data-draw="flows-chart" data-source="flows"></div>
+      <h3 style="margin-top:18px">توزيع تقييم الأداء</h3>
+      <div class="sub">من 1 (ضعيف) إلى 5 (متميز)، للموظفين الحاليين</div>
+      <div class="pf-chart" style="min-height:180px" data-draw="rating-chart" data-source="ratings"></div>
+    </div>
+  </div>
+
+  <div class="pf-insights" id="insights">
+    <div class="pf-insight"><span class="n">01</span><p>إدارة <b data-draw="low-dept-2" data-source="lowdept" data-field="department" data-row="0" class="dash-skeleton">—</b> عند <b data-draw="low-sr" data-source="lowdept" data-field="saudization" data-row="0" class="dash-skeleton">—</b> فقط، وهي الأولوية في خطة التوظيف القادمة.</p></div>
+    <div class="pf-insight"><span class="n">02</span><p>أعلى دوران في <b data-draw="hot-dept" data-source="hotdept" data-field="department" data-row="0" class="dash-skeleton">—</b> بمعدل <b data-draw="hot-to" data-source="hotdept" data-field="turnover" data-row="0" class="dash-skeleton">—</b>، وتستحق مقابلات خروج وخطة استبقاء.</p></div>
+    <div class="pf-insight"><span class="n">03</span><p>الموظفون بتقييم 1 أو 2 يمثلون <b data-draw="low-perf" data-source="kpis" data-field="low_perf_share" data-row="0" class="dash-skeleton">—</b> من الفريق، وهم المرشحون لخطط تطوير الأداء.</p></div>
+  </div>
+
+  <div class="pf-card wide" id="dept-table">
+    <h3>جدول الإدارات</h3>
+    <div class="sub">الموظفون الحاليون حتى نهاية نوفمبر 2025</div>
+    <div class="pf-tablewrap">
+      <table class="pf-table" data-source="bydept" data-row-key="department">
+        <thead><tr><th data-field="department">الإدارة</th><th data-field="headcount">الموظفون</th><th data-field="saudization">السعودة</th><th data-field="turnover">الدوران</th><th data-field="avg_absence">متوسط الغياب</th><th data-field="avg_salary">متوسط الراتب (ر.س)</th></tr></thead>
+        <tbody data-draw="dept-rows"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <p class="pf-foot" id="about">كل الأرقام هنا تجريبية صنعتها لأغراض العرض (375 موظفاً وهمياً في 6 إدارات). المستهدف 35% افتراضي للتوضيح وليس نسبة نطاقات رسمية. Synthetic sample data for portfolio purposes.</p>
+</div>
+<script>window.DASH_SRC={id:"employees",url:"data/hr.csv"};</script>
+<script src="shim.js"></script>
+<script src="lib.js"></script>
+<script>
+  const SR_TARGET = 0.35;
+  const MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+  const N = (rows) => rows.map((r) => ({ employee_id: r.employee_id, department: r.department, nationality: r.nationality, gender: r.gender, hire_date: r.hire_date, exit_date: r.exit_date || '', grade: r.grade, rating: +r.rating, absence_days: +r.absence_days, salary: +r.salary }));
+  dash.calc('kpis', {
+    title: 'HR KPIs for the selected department',
+    description: 'Current headcount (no exit date), Saudi and female share of current staff, 2025 exits, turnover = 2025 exits ÷ average of 1 Jan and current headcount, average absence days, share rated 1 or 2. For the department picked on the page (all if none).',
+    inputs: ['employees'],
+    fn: (employees) => {
+      employees = N(employees);
+      const dep = dash.params().department || '';
+      const v = employees.filter((d) => !dep || d.department === dep);
+      const act = v.filter((d) => !d.exit_date);
+      const start = v.filter((d) => d.hire_date < '2025-01-01' && (!d.exit_date || d.exit_date >= '2025-01-01')).length;
+      const exits = v.filter((d) => d.exit_date >= '2025-01-01').length;
+      return [{
+        headcount: act.length,
+        saudization: act.length ? act.filter((d) => d.nationality === 'سعودي').length / act.length : null,
+        female_share: act.length ? act.filter((d) => d.gender === 'أنثى').length / act.length : null,
+        exits,
+        turnover: (start + act.length) ? exits / ((start + act.length) / 2) : null,
+        avg_absence: d3.mean(act, (d) => d.absence_days),
+        low_perf_share: act.length ? act.filter((d) => d.rating <= 2).length / act.length : null,
+      }];
+    },
+  });
+  dash.calc('bydept', {
+    title: 'Department summary',
+    description: 'Per department: current headcount, Saudi share of current staff, 2025 turnover (exits ÷ average of 1 Jan and current headcount), average absence days and average salary of current staff. Ordered by headcount.',
+    inputs: ['employees'],
+    fn: (employees) => d3.rollups(N(employees), (v) => {
+      const act = v.filter((d) => !d.exit_date);
+      const start = v.filter((d) => d.hire_date < '2025-01-01' && (!d.exit_date || d.exit_date >= '2025-01-01')).length;
+      const exits = v.filter((d) => d.exit_date >= '2025-01-01').length;
+      return {
+        headcount: act.length,
+        saudization: act.filter((d) => d.nationality === 'سعودي').length / act.length,
+        turnover: exits / ((start + act.length) / 2),
+        avg_absence: d3.mean(act, (d) => d.absence_days),
+        avg_salary: d3.mean(act, (d) => d.salary),
+      };
+    }, (d) => d.department).map(([department, s]) => ({ department, ...s })).sort((a, b) => b.headcount - a.headcount),
+  });
+  dash.calc('lowdept', {
+    title: 'Department with the lowest Saudization',
+    description: 'The department whose current staff has the lowest Saudi share.',
+    inputs: ['employees'],
+    fn: (employees) => d3.rollups(N(employees).filter((d) => !d.exit_date), (v) => v.filter((d) => d.nationality === 'سعودي').length / v.length, (d) => d.department)
+      .map(([department, saudization]) => ({ department, saudization })).sort((a, b) => a.saudization - b.saudization).slice(0, 1),
+  });
+  dash.calc('hotdept', {
+    title: 'Department with the highest turnover',
+    description: 'The department with the highest 2025 turnover (exits ÷ average of 1 Jan and current headcount).',
+    inputs: ['employees'],
+    fn: (employees) => d3.rollups(N(employees), (v) => {
+      const act = v.filter((d) => !d.exit_date).length;
+      const start = v.filter((d) => d.hire_date < '2025-01-01' && (!d.exit_date || d.exit_date >= '2025-01-01')).length;
+      return v.filter((d) => d.exit_date >= '2025-01-01').length / ((start + act) / 2);
+    }, (d) => d.department).map(([department, turnover]) => ({ department, turnover })).sort((a, b) => b.turnover - a.turnover).slice(0, 1),
+  });
+  dash.calc('flows', {
+    title: 'Hires and exits by month, 2025',
+    description: 'Count of hire dates and of exit dates in each month of 2025 (Jan to Nov) for the selected department.',
+    inputs: ['employees'],
+    fn: (employees) => {
+      employees = N(employees);
+      const dep = dash.params().department || '';
+      const v = employees.filter((d) => !dep || d.department === dep);
+      return d3.range(1, 12).map((m) => '2025-' + String(m).padStart(2, '0')).map((month) => ({ month, hires: v.filter((d) => d.hire_date.slice(0, 7) === month).length, exits: v.filter((d) => d.exit_date.slice(0, 7) === month).length }));
+    },
+  });
+  dash.calc('ratings', {
+    title: 'Performance rating distribution',
+    description: 'Number of current employees at each rating 1 to 5 for the selected department.',
+    inputs: ['employees'],
+    fn: (employees) => {
+      employees = N(employees);
+      const dep = dash.params().department || '';
+      const act = employees.filter((d) => !d.exit_date && (!dep || d.department === dep));
+      return [1, 2, 3, 4, 5].map((rating) => ({ rating, employees: act.filter((d) => d.rating === rating).length }));
+    },
+  });
+
+  UI.accent();
+  document.querySelectorAll('.pf-seg button[data-dept]').forEach((b) => b.addEventListener('click', () => dash.setParams({ department: b.dataset.dept || null })));
+  dash.onData(() => {
+    const dep = dash.params().department || '';
+    document.querySelectorAll('.pf-seg button[data-dept]').forEach((b) => { b.classList.toggle('on', b.dataset.dept === dep); b.setAttribute('aria-pressed', String(b.dataset.dept === dep)); });
+  });
+
+  const K = () => dash.data('kpis');
+  const tgt = (el) => { el.textContent = d3.format('.0%')(SR_TARGET); };
+  dash.draw('target-a', tgt);
+  dash.draw('target-b', tgt);
+  dash.draw('k-hc', (el) => UI.text(el, K(), 'headcount', UI.num));
+  dash.draw('k-female', (el) => UI.text(el, K(), 'female_share', UI.pct));
+  dash.draw('k-exits', (el) => UI.text(el, K(), 'exits', UI.num));
+  dash.draw('k-to', (el) => UI.text(el, K(), 'turnover', UI.pct));
+  dash.draw('k-abs', (el) => UI.text(el, K(), 'avg_absence', (v) => d3.format('.1f')(v)));
+  dash.draw('low-perf', (el) => UI.text(el, K(), 'low_perf_share', UI.pct));
+  const srDraw = (el) => {
+    const k = K();
+    UI.text(el, k, 'saudization', UI.pct);
+    const v = k.status === 'ok' && k.data[0] ? k.data[0].saudization : null;
+    el.classList.toggle('pf-badv', v != null && v < SR_TARGET);
+    el.classList.toggle('pf-good', v != null && v >= SR_TARGET);
+  };
+  dash.draw('k-sr', srDraw);
+  dash.draw('lead-sr', srDraw);
+  dash.draw('low-dept', (el) => UI.text(el, dash.data('lowdept'), 'department'));
+  dash.draw('low-dept-2', (el) => UI.text(el, dash.data('lowdept'), 'department'));
+  dash.draw('low-sr', (el) => UI.text(el, dash.data('lowdept'), 'saudization', UI.pct));
+  dash.draw('hot-dept', (el) => UI.text(el, dash.data('hotdept'), 'department'));
+  dash.draw('hot-to', (el) => UI.text(el, dash.data('hotdept'), 'turnover', UI.pct));
+  dash.draw('hero-waffle', (el) => {
+    const k = K();
+    if (!UI.ready(el, k)) return;
+    const dep = dash.params().department || '';
+    UI.waffles(el, [{ label: dep || 'الشركة كاملة', share: k.data[0].saudization }], { target: SR_TARGET, l1: 'السعودة', maxCell: 22, aria: 'شبكة من 100 مربع تبين نسبة السعودة مقابل المستهدف' });
+  });
+  dash.draw('waffles', (el) => {
+    const c = dash.data('bydept');
+    if (!UI.ready(el, c)) return;
+    UI.waffles(el, c.data.map((d) => ({ label: d.department, share: d.saudization, hc: d.headcount })), { target: SR_TARGET, l1: 'السعودة', extra: (d) => ['الموظفون: ' + d.hc], aria: 'شبكات صغيرة لكل إدارة تبين نسبة السعودة مقابل المستهدف' });
+  });
+  dash.draw('flows-chart', (el) => {
+    const f = dash.data('flows');
+    if (!UI.ready(el, f)) return;
+    UI.diverge(el, f.data.map((d) => ({ label: MONTHS[+d.month.slice(5) - 1].slice(0, 3), full: MONTHS[+d.month.slice(5) - 1] + ' 2025', up: d.hires, down: d.exits })), { upLabel: 'تعيينات', downLabel: 'مغادرات', height: 220, aria: 'أعمدة للتعيينات فوق الخط والمغادرات تحته لكل شهر في 2025' });
+  });
+  dash.draw('rating-chart', (el) => {
+    const r = dash.data('ratings');
+    if (!UI.ready(el, r)) return;
+    UI.cols(el, r.data.map((d) => ({ label: String(d.rating), value: d.employees })), { height: 180, fmt: UI.num, aria: 'أعمدة توزيع تقييم الأداء من 1 إلى 5', color: (d) => (+d.label <= 2 ? 'var(--cds-chart-status-critical)' : 'var(--cds-chart-muted)') });
+  });
+  dash.draw('dept-rows', (tb) => {
+    const c = dash.data('bydept');
+    tb.replaceChildren();
+    if (c.status !== 'ok') return;
+    c.data.forEach((d) => {
+      const tr = document.createElement('tr');
+      const cells = [d.department, UI.num(d.headcount), UI.pct(d.saudization), UI.pct(d.turnover), d3.format('.1f')(d.avg_absence), d3.format(',.0f')(d.avg_salary)];
+      cells.forEach((v, i) => { const td = document.createElement('td'); td.textContent = v; if (i === 2 && d.saudization < SR_TARGET) td.className = 'pf-badv'; tr.appendChild(td); });
+      tb.appendChild(tr);
+    });
+  });
+</script>
+
+</main></body></html>

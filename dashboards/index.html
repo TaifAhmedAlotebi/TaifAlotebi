@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لوحات البيانات التفاعلية · طيف العتيبي</title>
+<meta name="description" content="ثلاث لوحات بيانات تفاعلية: متجر إلكتروني، مطاعم في جدة، والموارد البشرية والسعودة. بيانات تجريبية.">
+<meta name="theme-color" content="#24012f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="styles.css">
+<style>
+.hub-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; margin-top: 18px; }
+.hub-card { position: relative; display: grid; gap: 10px; align-content: start; padding: 26px; border-radius: 26px; text-decoration: none; color: #fffae8; background: #330c3d; border: 1px solid #4a1f4a; transition: transform 200ms ease, box-shadow 200ms ease; min-height: 230px; overflow: hidden; }
+.hub-card:hover { transform: translateY(-3px); box-shadow: 5px 5px 0 #572854; }
+.hub-card:focus-visible { outline: 2px solid #c5948c; outline-offset: 3px; }
+.hub-card .num { font: 700 15px Sora, sans-serif; color: #c5948c; }
+.hub-card h2 { margin: 0; font-size: 26px; line-height: 1.25; }
+.hub-card p { margin: 0; color: #d2b4b0; font-size: 14.5px; }
+.hub-card .go { margin-top: auto; display: inline-flex; width: fit-content; padding: 6px 16px; border-radius: 999px; background: #572854; box-shadow: 3px 3px 0 #fffae8; font-weight: 600; font-size: 14px; }
+.hub-card svg { position: absolute; inset-inline-end: 18px; top: 18px; width: 34px; height: 34px; fill: #fffae8; opacity: .9; }
+@media (prefers-reduced-motion: reduce) { .hub-card { transition: none; } }
+</style>
+</head><body><main class="wrap">
+<div class="bar"><a href="../">← العودة للبورتفوليو</a><nav aria-label="لوحات البيانات"><a href="./" aria-current="page">كل اللوحات</a><a href="store.html">متجر إلكتروني</a><a href="restaurants.html">مطاعم جدة</a><a href="hr.html">الموارد البشرية</a></nav></div>
+<div class="pf" dir="rtl" lang="ar">
+ <header class="pf-hero" style="grid-template-columns:minmax(0,1fr)">
+  <div class="pf-hero-copy">
+   <span class="pf-chip"><i></i>لوحات بيانات تفاعلية</span>
+   <h1 class="pf-title pf-kufi">ثلاث قصص من <em>البيانات</em></h1>
+   <p class="pf-en">Interactive dashboards · E-commerce, Restaurants, HR · sample data</p>
+   <p class="pf-lead">كل لوحة تبدأ بسؤال عمل حقيقي، وفيها فلاتر ورسوم تتفاعل معها. حرّكي المؤشر فوق أي رسم لترين الأرقام، واختاري مدينة أو فرعاً أو إدارة لتتغير الصفحة كلها.</p>
+  </div>
+ </header>
+ <div class="hub-cards">
+  <a class="hub-card" href="store.html"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0C54 36 64 46 100 50 64 54 54 64 50 100 46 64 36 54 0 50 36 46 46 36 50 0Z"/></svg><span class="num">01</span><h2>متجر إلكتروني سعودي</h2><p>سنة كاملة من المبيعات: ساعة دائرية للمواسم، خريطة المدن، والفئات الأعلى في المرتجعات.</p><span class="go">افتح اللوحة ←</span></a>
+  <a class="hub-card" href="restaurants.html"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0C54 36 64 46 100 50 64 54 54 64 50 100 46 64 36 54 0 50 36 46 46 36 50 0Z"/></svg><span class="num">02</span><h2>سلسلة مطاعم في جدة</h2><p>تقويم حراري لكل يوم، قنوات البيع، وتكلفة الطعام ووقت التحضير لكل فرع مقابل المستهدف.</p><span class="go">افتح اللوحة ←</span></a>
+  <a class="hub-card" href="hr.html"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0C54 36 64 46 100 50 64 54 54 64 50 100 46 64 36 54 0 50 36 46 46 36 50 0Z"/></svg><span class="num">03</span><h2>الموارد البشرية والسعودة</h2><p>كم تبعد الشركة عن مستهدف السعودة؟ شبكة لكل إدارة، والتعيينات والمغادرات شهرياً.</p><span class="go">افتح اللوحة ←</span></a>
+ </div>
+ <p class="pf-foot">كل الأرقام في هذه اللوحات تجريبية صُنعت لأغراض العرض. Synthetic sample data for portfolio purposes.</p>
+</div>
+</main></body></html>
